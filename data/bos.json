@@ -1,0 +1,2940 @@
+{
+  "category": "bos",
+  "retrieved": "2026-12-23",
+  "currency": "PHP",
+  "notes": "Prices are as displayed on the cited page on the retrieval date; VAT treatment is usually not stated. Items whose price_basis says 'budget estimate' come from a published engineering BOM, not a shop. Items sourced from the BigGo aggregator are Shopee/Lazada marketplace listings and are volatile. Null prices mean not found. Quantity rules of thumb in notes are general design guidance, not sourced figures.",
+  "materials": [
+    {
+      "group": "mounting",
+      "item": "Aluminium mounting rail 2.2 m",
+      "brand": "RSS (Reflections Solar Solutions)",
+      "model": null,
+      "key_specs": {
+        "length_m": 2.2,
+        "material": "aluminium"
+      },
+      "unit": "piece",
+      "price_php_min": 550,
+      "price_php_max": 550,
+      "price_basis": "per 2.2 m rail, supplier price as of 2026-10-27",
+      "seller": "Reflections Solar Solutions (RSS), as quoted by Solar Leyte",
+      "source_url": "https://solarleyte.com/posts/20kw-solar-system-price-philippines",
+      "date_seen": "2026-12-23",
+      "notes": "Rule of thumb: 2 rails per panel row; rail length per panel in portrait = panel width (~1.134 m) + ~20 mm gap, so roughly 2.3 m of rail per panel. Solar Leyte used 40 rails for 36 x 550 W panels."
+    },
+    {
+      "group": "mounting",
+      "item": "Aluminum rail",
+      "brand": "Sungrid",
+      "model": null,
+      "key_specs": {
+        "length_m": null,
+        "material": "aluminium"
+      },
+      "unit": "piece",
+      "price_php_min": 600,
+      "price_php_max": 600,
+      "price_basis": "per rail, retailer pricelist",
+      "seller": "Sungrid Energy (sungrid.com.ph, 'Retailers Pricelist')",
+      "source_url": "https://www.sungrid.com.ph/shop/aluminum-rail-11",
+      "date_seen": "2026-12-23",
+      "notes": "Length/profile not stated on the product page. Rule of thumb: 2 rails per panel row; rail length per panel in portrait = panel width (~1.134 m) + ~20 mm gap, so roughly 2.3 m of rail per panel."
+    },
+    {
+      "group": "mounting",
+      "item": "Railings (standard)",
+      "brand": null,
+      "model": null,
+      "key_specs": {
+        "length_m": null,
+        "material": "aluminium"
+      },
+      "unit": "piece",
+      "price_php_min": 600,
+      "price_php_max": 600,
+      "price_basis": "per rail",
+      "seller": "Solar Mall PH (solarmallph.com.ph)",
+      "source_url": "https://solarmallph.com.ph/",
+      "date_seen": "2026-12-23",
+      "notes": "Solar Mall PH price sheet, page says updated 2026-06-21. Sheet has no brand/model column. Length not stated."
+    },
+    {
+      "group": "mounting",
+      "item": "Pair of 2.1 m rails",
+      "brand": "Goomax",
+      "model": null,
+      "key_specs": {
+        "length_m": 2.1,
+        "pieces": 2,
+        "material": "aluminium"
+      },
+      "unit": "set",
+      "price_php_min": 850,
+      "price_php_max": 850,
+      "price_basis": "per pair",
+      "seller": "Solar Hub PH (solarhub.ph)",
+      "source_url": "https://www.solarhub.ph/products/goomax-4-2meters-railings/",
+      "date_seen": "2026-12-23",
+      "notes": "STALE: search index reported this page as roughly 6 years old; treat as a floor price only."
+    },
+    {
+      "group": "mounting",
+      "item": "Anodized aluminium rail 2,560 mm (6005-T5)",
+      "brand": null,
+      "model": null,
+      "key_specs": {
+        "length_m": 2.56,
+        "material": "aluminium 6005-T5"
+      },
+      "unit": "piece",
+      "price_php_min": 1500,
+      "price_php_max": 1500,
+      "price_basis": "budget estimate per rail",
+      "seller": "Engineering estimate (filipinoengineer.com BOM, 2026-04-20), not a shop listing",
+      "source_url": "https://filipinoengineer.com/blog/2026/04/bill-of-materials-and-installed-cost-estimate-5-5-kwp-rooftop-solar-pv-system.html",
+      "date_seen": "2026-12-23",
+      "notes": "Estimate used 8 rails for 10 x 550 W panels. Much higher than shop listings (550-600); treat as conservative."
+    },
+    {
+      "group": "mounting",
+      "item": "Mounting rail and clamps bundle",
+      "brand": "SNADI",
+      "model": null,
+      "key_specs": {
+        "material": "anodized aluminium",
+        "includes": "end clamp, mid clamp, T-foot options",
+        "length_m": null
+      },
+      "unit": "set",
+      "price_php_min": 1000,
+      "price_php_max": 1000,
+      "price_basis": "per bundle",
+      "seller": "LakaSolar Philippines (lakasolar.ph)",
+      "source_url": "https://lakasolar.ph/shop/product/solar-panel-mounting-rail-and-clamps",
+      "date_seen": "2026-12-23",
+      "notes": "Rail length and exact contents not stated."
+    },
+    {
+      "group": "mounting",
+      "item": "Mid clamp",
+      "brand": "Sungrid",
+      "model": null,
+      "key_specs": {
+        "material": "aluminium"
+      },
+      "unit": "piece",
+      "price_php_min": 43.75,
+      "price_php_max": 43.75,
+      "price_basis": "per piece",
+      "seller": "Sungrid Energy (sungrid.com.ph, 'Retailers Pricelist')",
+      "source_url": "https://www.sungrid.com.ph/shop/mid-clamp-14",
+      "date_seen": "2026-12-23",
+      "notes": "Rule of thumb: mid clamps = 2 x (panels in row - 1) per row; roughly 2 per panel. Search index showed it as out of stock at one point."
+    },
+    {
+      "group": "mounting",
+      "item": "Mid clamp",
+      "brand": "ALLTOP",
+      "model": null,
+      "key_specs": {
+        "material": "aluminium"
+      },
+      "unit": "piece",
+      "price_php_min": 45,
+      "price_php_max": 45,
+      "price_basis": "per piece, Manila warehouse",
+      "seller": "ALLTOP (alltopelec.com)",
+      "source_url": "https://alltopelec.com/product/alltop-solar-panel-mid-clamp/",
+      "date_seen": "2026-12-23",
+      "notes": "Rule of thumb: mid clamps = 2 x (panels in row - 1) per row; roughly 2 per panel. Stock note on page dated 2026-06-29."
+    },
+    {
+      "group": "mounting",
+      "item": "Mid clamp",
+      "brand": "RSS (Reflections Solar Solutions)",
+      "model": null,
+      "key_specs": {
+        "material": "aluminium"
+      },
+      "unit": "piece",
+      "price_php_min": 50,
+      "price_php_max": 50,
+      "price_basis": "per piece, as of 2026-10-27",
+      "seller": "Reflections Solar Solutions (RSS), as quoted by Solar Leyte",
+      "source_url": "https://solarleyte.com/posts/20kw-solar-system-price-philippines",
+      "date_seen": "2026-12-23",
+      "notes": "Rule of thumb: mid clamps = 2 x (panels in row - 1) per row; roughly 2 per panel."
+    },
+    {
+      "group": "mounting",
+      "item": "Mid clamp (30 mm)",
+      "brand": null,
+      "model": null,
+      "key_specs": {
+        "material": "aluminium"
+      },
+      "unit": "piece",
+      "price_php_min": 60,
+      "price_php_max": 60,
+      "price_basis": "per piece",
+      "seller": "Anak Araw (anakaraw.com)",
+      "source_url": "https://anakaraw.com/index.php?rt=product/product&path=99&product_id=192",
+      "date_seen": "2026-12-23",
+      "notes": "Rule of thumb: mid clamps = 2 x (panels in row - 1) per row; roughly 2 per panel. Adjustable version sold as 2 pcs for 150."
+    },
+    {
+      "group": "mounting",
+      "item": "Middle clamp",
+      "brand": "Solaric",
+      "model": null,
+      "key_specs": {
+        "material": "extruded aluminium with steel bolt and nut"
+      },
+      "unit": "piece",
+      "price_php_min": 72,
+      "price_php_max": 72,
+      "price_basis": "per piece",
+      "seller": "Solaric (solaric.com.ph)",
+      "source_url": "https://solaric.com.ph/product/middle-clamp/",
+      "date_seen": "2026-12-23",
+      "notes": "Rule of thumb: mid clamps = 2 x (panels in row - 1) per row; roughly 2 per panel."
+    },
+    {
+      "group": "mounting",
+      "item": "Mid clamp with rubber",
+      "brand": "Goomax",
+      "model": null,
+      "key_specs": {
+        "material": "aluminium"
+      },
+      "unit": "piece",
+      "price_php_min": 35,
+      "price_php_max": 35,
+      "price_basis": "per piece",
+      "seller": "Solar Hub PH (solarhub.ph)",
+      "source_url": "https://www.solarhub.ph/products/goomax-mid-clamp/",
+      "date_seen": "2026-12-23",
+      "notes": "STALE: search index reported this page as roughly 6 years old; treat as a floor price only."
+    },
+    {
+      "group": "mounting",
+      "item": "End clamp",
+      "brand": "Sungrid",
+      "model": null,
+      "key_specs": {
+        "material": "aluminium"
+      },
+      "unit": "piece",
+      "price_php_min": 47.5,
+      "price_php_max": 47.5,
+      "price_basis": "per piece",
+      "seller": "Sungrid Energy (sungrid.com.ph, 'Retailers Pricelist')",
+      "source_url": "https://www.sungrid.com.ph/shop/end-clamp-15",
+      "date_seen": "2026-12-23",
+      "notes": "Rule of thumb: 4 end clamps per panel row (2 per rail end)."
+    },
+    {
+      "group": "mounting",
+      "item": "End clamp",
+      "brand": null,
+      "model": null,
+      "key_specs": {
+        "material": "aluminium"
+      },
+      "unit": "piece",
+      "price_php_min": 50,
+      "price_php_max": 50,
+      "price_basis": "per piece",
+      "seller": "Anak Araw (anakaraw.com)",
+      "source_url": "https://anakaraw.com/index.php?rt=product/product&path=99&product_id=191",
+      "date_seen": "2026-12-23",
+      "notes": "Rule of thumb: 4 end clamps per panel row (2 per rail end). Solar Mall PH also lists end clamp at 50."
+    },
+    {
+      "group": "mounting",
+      "item": "End clamp",
+      "brand": "RSS (Reflections Solar Solutions)",
+      "model": null,
+      "key_specs": {
+        "material": "aluminium"
+      },
+      "unit": "piece",
+      "price_php_min": 100,
+      "price_php_max": 100,
+      "price_basis": "per piece, as of 2026-10-27",
+      "seller": "Reflections Solar Solutions (RSS), as quoted by Solar Leyte",
+      "source_url": "https://solarleyte.com/posts/20kw-solar-system-price-philippines",
+      "date_seen": "2026-12-23",
+      "notes": "Rule of thumb: 4 end clamps per panel row (2 per rail end)."
+    },
+    {
+      "group": "mounting",
+      "item": "L-foot",
+      "brand": "Sungrid",
+      "model": null,
+      "key_specs": {
+        "material": "aluminium",
+        "roof_type": "metal / rib-type with hanger bolt or screw"
+      },
+      "unit": "piece",
+      "price_php_min": 72.5,
+      "price_php_max": 72.5,
+      "price_basis": "per piece",
+      "seller": "Sungrid Energy (sungrid.com.ph, 'Retailers Pricelist')",
+      "source_url": "https://www.sungrid.com.ph/shop/l-feet-16",
+      "date_seen": "2026-12-23",
+      "notes": "Rule of thumb: one L-foot every 1.0-1.2 m of rail (closer in typhoon-prone/high-wind zones); about 2 per 2.2 m rail, roughly 2-4 per panel."
+    },
+    {
+      "group": "mounting",
+      "item": "L-foot (LFOOT standard)",
+      "brand": null,
+      "model": null,
+      "key_specs": {
+        "roof_type": "metal"
+      },
+      "unit": "piece",
+      "price_php_min": 75,
+      "price_php_max": 75,
+      "price_basis": "per piece",
+      "seller": "Solar Mall PH (solarmallph.com.ph)",
+      "source_url": "https://solarmallph.com.ph/",
+      "date_seen": "2026-12-23",
+      "notes": "Solar Mall PH price sheet, page says updated 2026-06-21. Sheet has no brand/model column. Rule of thumb: one L-foot every 1.0-1.2 m of rail (closer in typhoon-prone/high-wind zones); about 2 per 2.2 m rail, roughly 2-4 per panel."
+    },
+    {
+      "group": "mounting",
+      "item": "L-foot",
+      "brand": "RSS (Reflections Solar Solutions)",
+      "model": null,
+      "key_specs": {
+        "roof_type": "metal"
+      },
+      "unit": "piece",
+      "price_php_min": 89.6,
+      "price_php_max": 89.6,
+      "price_basis": "per piece, as of 2026-10-27",
+      "seller": "Reflections Solar Solutions (RSS), as quoted by Solar Leyte",
+      "source_url": "https://solarleyte.com/posts/20kw-solar-system-price-philippines",
+      "date_seen": "2026-12-23",
+      "notes": "Rule of thumb: one L-foot every 1.0-1.2 m of rail (closer in typhoon-prone/high-wind zones); about 2 per 2.2 m rail, roughly 2-4 per panel. Solar Leyte used 80 L-feet for 36 panels."
+    },
+    {
+      "group": "mounting",
+      "item": "L-foot with rubber",
+      "brand": "Goomax",
+      "model": null,
+      "key_specs": {
+        "roof_type": "metal"
+      },
+      "unit": "piece",
+      "price_php_min": 90,
+      "price_php_max": 90,
+      "price_basis": "per piece",
+      "seller": "Solar Hub PH (solarhub.ph)",
+      "source_url": "https://www.solarhub.ph/products/goomax-l-foot-mounting-structure/",
+      "date_seen": "2026-12-23",
+      "notes": "STALE: search index reported this page as roughly 6 years old; treat as a floor price only."
+    },
+    {
+      "group": "mounting",
+      "item": "Hanger bolt with L-foot",
+      "brand": null,
+      "model": null,
+      "key_specs": {
+        "roof_type": "metal roof on wood/steel purlin"
+      },
+      "unit": "piece",
+      "price_php_min": 150,
+      "price_php_max": 150,
+      "price_basis": "per piece",
+      "seller": "Anak Araw (anakaraw.com)",
+      "source_url": "https://anakaraw.com/index.php?rt=product/product&path=99&product_id=178",
+      "date_seen": "2026-12-23",
+      "notes": "Hanger bolt 200 mm alone is 100; hanger bolt with plate is 150. Rule of thumb: one L-foot every 1.0-1.2 m of rail (closer in typhoon-prone/high-wind zones); about 2 per 2.2 m rail, roughly 2-4 per panel."
+    },
+    {
+      "group": "mounting",
+      "item": "L-foot / roof anchor, stainless, GI roof type",
+      "brand": null,
+      "model": null,
+      "key_specs": {
+        "material": "stainless steel",
+        "roof_type": "GI metal"
+      },
+      "unit": "piece",
+      "price_php_min": 220,
+      "price_php_max": 220,
+      "price_basis": "budget estimate per piece",
+      "seller": "Engineering estimate (filipinoengineer.com BOM, 2026-04-20), not a shop listing",
+      "source_url": "https://filipinoengineer.com/blog/2026/04/bill-of-materials-and-installed-cost-estimate-5-5-kwp-rooftop-solar-pv-system.html",
+      "date_seen": "2026-12-23",
+      "notes": "Estimate used 16 for 10 panels."
+    },
+    {
+      "group": "mounting",
+      "item": "Roof hook for flat and tile roof",
+      "brand": null,
+      "model": null,
+      "key_specs": {
+        "roof_type": "tile / flat"
+      },
+      "unit": "piece",
+      "price_php_min": 180,
+      "price_php_max": 180,
+      "price_basis": "per piece",
+      "seller": "Anak Araw (anakaraw.com)",
+      "source_url": "https://anakaraw.com/index.php?rt=product/product&path=99&product_id=187",
+      "date_seen": "2026-12-23",
+      "notes": "Tile roofs: one hook per rail support point in place of an L-foot. A second 'roof hook for flat roof' listing is 300."
+    },
+    {
+      "group": "mounting",
+      "item": "Roof hook, double adjustable",
+      "brand": null,
+      "model": null,
+      "key_specs": {
+        "roof_type": "tile"
+      },
+      "unit": "piece",
+      "price_php_min": 440,
+      "price_php_max": 440,
+      "price_basis": "per piece",
+      "seller": "Anak Araw (anakaraw.com)",
+      "source_url": "https://anakaraw.com/index.php?rt=product/product&path=99&product_id=185",
+      "date_seen": "2026-12-23",
+      "notes": "Use in place of L-feet on tile roofs."
+    },
+    {
+      "group": "mounting",
+      "item": "Railless mounting bracket for corrugated GI roof, 4 sets",
+      "brand": null,
+      "model": null,
+      "key_specs": {
+        "roof_type": "corrugated GI",
+        "pieces": 4
+      },
+      "unit": "set",
+      "price_php_min": 2000,
+      "price_php_max": 2000,
+      "price_basis": "per 4 sets (enough for one panel)",
+      "seller": "Anak Araw (anakaraw.com)",
+      "source_url": "https://anakaraw.com/index.php?rt=product/product&path=99&product_id=132",
+      "date_seen": "2026-12-23",
+      "notes": "No rails needed; 4 brackets per panel. Single 'no rail' brackets also listed at 280 each."
+    },
+    {
+      "group": "mounting",
+      "item": "Standing seam roof clamp",
+      "brand": null,
+      "model": null,
+      "key_specs": {
+        "roof_type": "standing seam metal",
+        "material": "aluminium alloy"
+      },
+      "unit": "piece",
+      "price_php_min": 287,
+      "price_php_max": 705,
+      "price_basis": "per piece, Shopee 1-pc variant prices across several sellers",
+      "seller": "Shopee sellers (smellingshine1.ph, sunnylife.ph, upleiwonder.ph and others)",
+      "source_url": "https://ph.biggo.com/s/standing%20seam%20solar%20clamp/",
+      "date_seen": "2026-12-23",
+      "notes": "Marketplace listing price seen via BigGo PH aggregator (Dec 2026 snapshot). Marketplace prices are volatile and many listings are drop-ship relists with inflated prices; verify on the listing. Non-penetrating; replaces L-feet, same spacing rule. No PH specialist-store listing found for standing-seam or rib-type (trapezoidal) clamps."
+    },
+    {
+      "group": "mounting",
+      "item": "Rail splice",
+      "brand": "Sungrid",
+      "model": null,
+      "key_specs": {},
+      "unit": "piece",
+      "price_php_min": 68.75,
+      "price_php_max": 68.75,
+      "price_basis": "per piece",
+      "seller": "Sungrid Energy (sungrid.com.ph, 'Retailers Pricelist')",
+      "source_url": "https://www.sungrid.com.ph/shop/rail-splice-13",
+      "date_seen": "2026-12-23",
+      "notes": "One splice per rail-to-rail joint."
+    },
+    {
+      "group": "mounting",
+      "item": "Rail splice kit",
+      "brand": "RSS (Reflections Solar Solutions)",
+      "model": null,
+      "key_specs": {},
+      "unit": "piece",
+      "price_php_min": 89.6,
+      "price_php_max": 89.6,
+      "price_basis": "per piece, as of 2026-10-27",
+      "seller": "Reflections Solar Solutions (RSS), as quoted by Solar Leyte",
+      "source_url": "https://solarleyte.com/posts/20kw-solar-system-price-philippines",
+      "date_seen": "2026-12-23",
+      "notes": "One per rail joint. Solar Mall PH lists splice kit at 80; Anak Araw at 150; Goomax (Solar Hub, stale) at 60."
+    },
+    {
+      "group": "mounting",
+      "item": "Grounding lug",
+      "brand": "Sungrid",
+      "model": null,
+      "key_specs": {},
+      "unit": "piece",
+      "price_php_min": 47.5,
+      "price_php_max": 47.5,
+      "price_basis": "per piece",
+      "seller": "Sungrid Energy (sungrid.com.ph, 'Retailers Pricelist')",
+      "source_url": "https://www.sungrid.com.ph/shop/grounding-lug-17",
+      "date_seen": "2026-12-23",
+      "notes": "Rule of thumb: 1 lug per rail (or per row) to bond rails to the equipment grounding conductor. Anak Araw lists 60; Goomax (Solar Hub, stale) 40."
+    },
+    {
+      "group": "mounting",
+      "item": "Grounding clip",
+      "brand": "Sungrid",
+      "model": null,
+      "key_specs": {},
+      "unit": "piece",
+      "price_php_min": 5,
+      "price_php_max": 5,
+      "price_basis": "per piece",
+      "seller": "Sungrid Energy (sungrid.com.ph, 'Retailers Pricelist')",
+      "source_url": "https://www.sungrid.com.ph/shop/grounding-clip-18",
+      "date_seen": "2026-12-23",
+      "notes": "Rule of thumb: 1 clip under each mid clamp to bond panel frames to rail. Solar Mall PH lists 'Grounding Clip' at 65 (probably a different part)."
+    },
+    {
+      "group": "mounting",
+      "item": "Slider nut for mounting rail, 5 pcs",
+      "brand": null,
+      "model": null,
+      "key_specs": {
+        "pieces": 5
+      },
+      "unit": "set",
+      "price_php_min": 100,
+      "price_php_max": 100,
+      "price_basis": "per 5 pcs",
+      "seller": "Anak Araw (anakaraw.com)",
+      "source_url": "https://anakaraw.com/index.php?rt=product/product&path=99&product_id=180",
+      "date_seen": "2026-12-23",
+      "notes": ""
+    },
+    {
+      "group": "mounting",
+      "item": "Adjustable tilt mounting bracket (fixed or portable)",
+      "brand": null,
+      "model": null,
+      "key_specs": {
+        "use": "ground / flat roof tilt mount for small arrays"
+      },
+      "unit": "set",
+      "price_php_min": 1500,
+      "price_php_max": 1500,
+      "price_basis": "per bracket set",
+      "seller": "Anak Araw (anakaraw.com)",
+      "source_url": "https://anakaraw.com/index.php?rt=product/product&path=99&product_id=133",
+      "date_seen": "2026-12-23",
+      "notes": "Small tilt frame, not an engineered ground-mount structure."
+    },
+    {
+      "group": "mounting",
+      "item": "Galvanized steel triangle bracket, pole/ground mount",
+      "brand": null,
+      "model": null,
+      "key_specs": {
+        "material": "galvanized steel"
+      },
+      "unit": "set",
+      "price_php_min": 2142,
+      "price_php_max": 2142,
+      "price_basis": "per set, Lazada",
+      "seller": "Lazada - Tools Home Hub Concept Store",
+      "source_url": "https://ph.biggo.com/s/solar%20ground%20mount/",
+      "date_seen": "2026-12-23",
+      "notes": "Marketplace listing price seen via BigGo PH aggregator (Dec 2026 snapshot). Marketplace prices are volatile and many listings are drop-ship relists with inflated prices; verify on the listing. This was the only ground-mount item found."
+    },
+    {
+      "group": "mounting",
+      "item": "Engineered ground-mount structure (per kW)",
+      "brand": null,
+      "model": null,
+      "key_specs": {},
+      "unit": "set",
+      "price_php_min": null,
+      "price_php_max": null,
+      "price_basis": null,
+      "seller": null,
+      "source_url": null,
+      "date_seen": "2026-12-23",
+      "notes": "NOT FOUND: no Philippine listing or per-kW price for engineered ground-mount structures (steel/aluminium frames with foundations) was found. Usually quoted per project."
+    },
+    {
+      "group": "dc_side",
+      "item": "PV cable 4 mm2, per metre",
+      "brand": null,
+      "model": null,
+      "key_specs": {
+        "size_mm2": 4,
+        "length_m": 1
+      },
+      "unit": "metre",
+      "price_php_min": 100,
+      "price_php_max": 200,
+      "price_basis": "per metre (two listings: 100 and 200)",
+      "seller": "Anak Araw (anakaraw.com)",
+      "source_url": "https://anakaraw.com/index.php?rt=product/category&path=96",
+      "date_seen": "2026-12-23",
+      "notes": "Rule of thumb: 4 mm2 suits a single string up to ~15 A over short runs; use 6 mm2 for long runs (>20-30 m) or high-current modules. Budget roughly 10-20 m of red + black per string plus roof-to-inverter distance."
+    },
+    {
+      "group": "dc_side",
+      "item": "PV cable 4 mm2 duplex, per metre",
+      "brand": null,
+      "model": null,
+      "key_specs": {
+        "size_mm2": 4,
+        "cores": 2,
+        "length_m": 1
+      },
+      "unit": "metre",
+      "price_php_min": 80,
+      "price_php_max": 80,
+      "price_basis": "per metre of twin cable",
+      "seller": "Solar Hub PH (solarhub.ph)",
+      "source_url": "https://www.solarhub.ph/products/1-meter-4mm%c2%b2-duplex-pv-cable/",
+      "date_seen": "2026-12-23",
+      "notes": "STALE: search index reported this page as roughly 6 years old; treat as a floor price only. Rule of thumb: 4 mm2 suits a single string up to ~15 A over short runs; use 6 mm2 for long runs (>20-30 m) or high-current modules. Budget roughly 10-20 m of red + black per string plus roof-to-inverter distance."
+    },
+    {
+      "group": "dc_side",
+      "item": "PV cable 4 mm2, 100 m roll",
+      "brand": null,
+      "model": null,
+      "key_specs": {
+        "size_mm2": 4,
+        "length_m": 100
+      },
+      "unit": "roll",
+      "price_php_min": 10500,
+      "price_php_max": 10500,
+      "price_basis": "per 100 m roll (105 per metre)",
+      "seller": "Solar Mall PH (solarmallph.com.ph)",
+      "source_url": "https://solarmallph.com.ph/",
+      "date_seen": "2026-12-23",
+      "notes": "Solar Mall PH price sheet, page says updated 2026-06-21. Sheet has no brand/model column. Rule of thumb: 4 mm2 suits a single string up to ~15 A over short runs; use 6 mm2 for long runs (>20-30 m) or high-current modules. Budget roughly 10-20 m of red + black per string plus roof-to-inverter distance."
+    },
+    {
+      "group": "dc_side",
+      "item": "PV cable 4 mm2 (red), roll",
+      "brand": "Sungrid",
+      "model": null,
+      "key_specs": {
+        "size_mm2": 4,
+        "length_m": null,
+        "colour": "red"
+      },
+      "unit": "roll",
+      "price_php_min": 3600,
+      "price_php_max": 3600,
+      "price_basis": "per roll, length not stated",
+      "seller": "Sungrid Energy (sungrid.com.ph, 'Retailers Pricelist')",
+      "source_url": "https://www.sungrid.com.ph/shop/solar-pv-cable-12",
+      "date_seen": "2026-12-23",
+      "notes": "Roll length not stated on page - do not derive a per-metre price."
+    },
+    {
+      "group": "dc_side",
+      "item": "PV cable 4 mm2, industrial reel",
+      "brand": "Lapp",
+      "model": null,
+      "key_specs": {
+        "size_mm2": 4,
+        "temp_c": 120
+      },
+      "unit": "metre",
+      "price_php_min": 68.03,
+      "price_php_max": 81.43,
+      "price_basis": "per metre when buying a reel, RS indicative price",
+      "seller": "RS Philippines (ph.rs-online.com)",
+      "source_url": "https://ph.rs-online.com/web/p/solar-cable/0433401",
+      "date_seen": "2026-12-23",
+      "notes": "Seen in search-result snippet only; RS prices are indicative and VAT treatment unclear."
+    },
+    {
+      "group": "dc_side",
+      "item": "Solar DC cable 4 mm2 UV-rated",
+      "brand": null,
+      "model": null,
+      "key_specs": {
+        "size_mm2": 4
+      },
+      "unit": "metre",
+      "price_php_min": 120,
+      "price_php_max": 120,
+      "price_basis": "budget estimate per metre",
+      "seller": "Engineering estimate (filipinoengineer.com BOM, 2026-04-20), not a shop listing",
+      "source_url": "https://filipinoengineer.com/blog/2026/04/bill-of-materials-and-installed-cost-estimate-5-5-kwp-rooftop-solar-pv-system.html",
+      "date_seen": "2026-12-23",
+      "notes": "Estimate used 120 m for a 5.5 kWp 2-string system."
+    },
+    {
+      "group": "dc_side",
+      "item": "PV cable 6 mm2 twin-core, roll",
+      "brand": null,
+      "model": null,
+      "key_specs": {
+        "size_mm2": 6,
+        "cores": 2,
+        "length_m": null
+      },
+      "unit": "roll",
+      "price_php_min": 12500,
+      "price_php_max": 12500,
+      "price_basis": "per roll, length not stated (the 4 mm2 row is 100 m)",
+      "seller": "Solar Mall PH (solarmallph.com.ph)",
+      "source_url": "https://solarmallph.com.ph/",
+      "date_seen": "2026-12-23",
+      "notes": "Solar Mall PH price sheet, page says updated 2026-06-21. Sheet has no brand/model column."
+    },
+    {
+      "group": "dc_side",
+      "item": "PV cable 6 mm2 (red), roll",
+      "brand": "Sungrid",
+      "model": null,
+      "key_specs": {
+        "size_mm2": 6,
+        "length_m": null,
+        "colour": "red"
+      },
+      "unit": "roll",
+      "price_php_min": 4600,
+      "price_php_max": 4600,
+      "price_basis": "per roll, length not stated",
+      "seller": "Sungrid Energy (sungrid.com.ph, 'Retailers Pricelist')",
+      "source_url": "https://www.sungrid.com.ph/shop/solar-pv-cable-12",
+      "date_seen": "2026-12-23",
+      "notes": "Roll length not stated."
+    },
+    {
+      "group": "dc_side",
+      "item": "PV cable 2 x 6 mm2, 50 m roll",
+      "brand": "RSS (Reflections Solar Solutions)",
+      "model": null,
+      "key_specs": {
+        "size_mm2": 6,
+        "cores": 2,
+        "length_m": 50
+      },
+      "unit": "roll",
+      "price_php_min": 4000,
+      "price_php_max": 4000,
+      "price_basis": "per 50 m twin roll (80 per metre), as of 2026-10-27",
+      "seller": "Reflections Solar Solutions (RSS), as quoted by Solar Leyte",
+      "source_url": "https://solarleyte.com/posts/20kw-solar-system-price-philippines",
+      "date_seen": "2026-12-23",
+      "notes": "Solar Leyte used 4 rolls for a 19.8 kWp, 4-string array."
+    },
+    {
+      "group": "dc_side",
+      "item": "PV cable 6 mm2, industrial reel",
+      "brand": "Helukabel / NEMIQ",
+      "model": null,
+      "key_specs": {
+        "size_mm2": 6
+      },
+      "unit": "metre",
+      "price_php_min": 99.53,
+      "price_php_max": 127.1,
+      "price_basis": "per metre when buying a reel, RS indicative price",
+      "seller": "RS Philippines (ph.rs-online.com)",
+      "source_url": "https://ph.rs-online.com/web/p/solar-cable/0361961",
+      "date_seen": "2026-12-23",
+      "notes": "Seen in search-result snippet only. Helukabel 99.53/m; NEMIQ 127.10/m (https://ph.rs-online.com/web/p/solar-cable/0756582)."
+    },
+    {
+      "group": "dc_side",
+      "item": "PV cable 4/6/8 mm2 per metre (LakaSolar listing)",
+      "brand": null,
+      "model": null,
+      "key_specs": {
+        "size_mm2": "4/6/8"
+      },
+      "unit": "metre",
+      "price_php_min": null,
+      "price_php_max": null,
+      "price_basis": null,
+      "seller": "LakaSolar Philippines (lakasolar.ph)",
+      "source_url": "https://lakasolar.ph/shop/product/solar-pv-cable-4mm-6mm-8mm-per-meter",
+      "date_seen": "2026-12-23",
+      "notes": "PRICE UNREADABLE: page text was garbled ('P6O0/m P80/m P90/m', headline 1,200). Not recorded to avoid guessing."
+    },
+    {
+      "group": "dc_side",
+      "item": "MC4 connector pair",
+      "brand": "Xiongi",
+      "model": null,
+      "key_specs": {
+        "voltage_v": null
+      },
+      "unit": "set",
+      "price_php_min": 200,
+      "price_php_max": 200,
+      "price_basis": "per male+female pair",
+      "seller": "LakaSolar Philippines (lakasolar.ph)",
+      "source_url": "https://lakasolar.ph/shop/product/xiongi-solar-mc4-connector-pair",
+      "date_seen": "2026-12-23",
+      "notes": "Rule of thumb: about 2 MC4 pairs per string (inverter/combiner end plus home-run extension)."
+    },
+    {
+      "group": "dc_side",
+      "item": "MC4 connector Evo 2, 1500 V",
+      "brand": null,
+      "model": "Evo 2",
+      "key_specs": {
+        "voltage_v": 1500
+      },
+      "unit": "set",
+      "price_php_min": 150,
+      "price_php_max": 150,
+      "price_basis": "per pair",
+      "seller": "Anak Araw (anakaraw.com)",
+      "source_url": "https://anakaraw.com/index.php?rt=product/product&path=78_70&product_id=156",
+      "date_seen": "2026-12-23",
+      "notes": "Rule of thumb: about 2 MC4 pairs per string (inverter/combiner end plus home-run extension)."
+    },
+    {
+      "group": "dc_side",
+      "item": "MC4 connector (standard)",
+      "brand": null,
+      "model": null,
+      "key_specs": {},
+      "unit": "set",
+      "price_php_min": 50,
+      "price_php_max": 50,
+      "price_basis": "per pair (unit not explicit on sheet)",
+      "seller": "Solar Mall PH (solarmallph.com.ph)",
+      "source_url": "https://solarmallph.com.ph/",
+      "date_seen": "2026-12-23",
+      "notes": "Solar Mall PH price sheet, page says updated 2026-06-21. Sheet has no brand/model column. Anak Araw sells 5 pairs for 100 and 2 pairs for 70 (generic)."
+    },
+    {
+      "group": "dc_side",
+      "item": "MC4 Y-branch connector cable, 1 to 2",
+      "brand": null,
+      "model": null,
+      "key_specs": {
+        "ways": 2
+      },
+      "unit": "set",
+      "price_php_min": 500,
+      "price_php_max": 500,
+      "price_basis": "per M/F pair",
+      "seller": "LakaSolar Philippines (lakasolar.ph)",
+      "source_url": "https://lakasolar.ph/shop/product/mc4-solar-pv-y-branch-connector-cable-2",
+      "date_seen": "2026-12-23",
+      "notes": "Rule of thumb: 1 pair per two strings paralleled at the roof. Anak Araw 2-way branch is 320."
+    },
+    {
+      "group": "dc_side",
+      "item": "MC4 Y-type 4-way branch connector",
+      "brand": null,
+      "model": null,
+      "key_specs": {
+        "ways": 4
+      },
+      "unit": "set",
+      "price_php_min": 680,
+      "price_php_max": 680,
+      "price_basis": "per pair",
+      "seller": "LakaSolar Philippines (lakasolar.ph)",
+      "source_url": "https://lakasolar.ph/shop/product/mc4-solar-pv-connector-y-type-4-way",
+      "date_seen": "2026-12-23",
+      "notes": "Anak Araw 3-way branch connector is 500. Check connector current rating against combined string current."
+    },
+    {
+      "group": "dc_side",
+      "item": "DC MCB 2P 63 A",
+      "brand": null,
+      "model": null,
+      "key_specs": {
+        "rating_a": 63,
+        "poles": 2,
+        "voltage_v": null
+      },
+      "unit": "piece",
+      "price_php_min": 250,
+      "price_php_max": 250,
+      "price_basis": "per piece",
+      "seller": "Anak Araw (anakaraw.com)",
+      "source_url": "https://anakaraw.com/index.php?rt=product/product&path=94&product_id=263",
+      "date_seen": "2026-12-23",
+      "notes": "Rule of thumb: 1 two-pole DC breaker or isolator per string/MPPT input, rated >= 1.25 x Isc and >= max system Voc. Voltage rating not stated. Other Anak Araw DC MCBs: 32 A 220-250, 10 A 250, 4P 63 A 350."
+    },
+    {
+      "group": "dc_side",
+      "item": "DC MCB DZ47-63DC C20 / C32 / C63",
+      "brand": null,
+      "model": "DZ47-63DC",
+      "key_specs": {
+        "rating_a": "20/32/63",
+        "poles": null
+      },
+      "unit": "piece",
+      "price_php_min": 900,
+      "price_php_max": 900,
+      "price_basis": "per piece (shop card)",
+      "seller": "Solar Mall PH (solarmallph.com.ph)",
+      "source_url": "https://solarmallph.com.ph/",
+      "date_seen": "2026-12-23",
+      "notes": "Solar Mall PH price sheet, page says updated 2026-06-21. Sheet has no brand/model column. Rule of thumb: 1 two-pole DC breaker or isolator per string/MPPT input, rated >= 1.25 x Isc and >= max system Voc."
+    },
+    {
+      "group": "dc_side",
+      "item": "DC breaker 2P 500 V 6 kA curve C, 16-63 A",
+      "brand": null,
+      "model": null,
+      "key_specs": {
+        "rating_a": "16/20/32/63",
+        "poles": 2,
+        "voltage_v": 500,
+        "breaking_ka": 6
+      },
+      "unit": "piece",
+      "price_php_min": 390,
+      "price_php_max": 390,
+      "price_basis": "per piece",
+      "seller": "Solar Hub PH (solarhub.ph)",
+      "source_url": "https://www.solarhub.ph/products/dc-breaker-32a-2p-550v-6ka-curve-c/",
+      "date_seen": "2026-12-23",
+      "notes": "STALE: search index reported this page as roughly 6 years old; treat as a floor price only."
+    },
+    {
+      "group": "dc_side",
+      "item": "DC MCB 2P 20 A 1000 VDC",
+      "brand": null,
+      "model": null,
+      "key_specs": {
+        "rating_a": 20,
+        "poles": 2,
+        "voltage_v": 1000
+      },
+      "unit": "piece",
+      "price_php_min": 900,
+      "price_php_max": 900,
+      "price_basis": "budget estimate per piece",
+      "seller": "Engineering estimate (filipinoengineer.com BOM, 2026-04-20), not a shop listing",
+      "source_url": "https://filipinoengineer.com/blog/2026/04/bill-of-materials-and-installed-cost-estimate-5-5-kwp-rooftop-solar-pv-system.html",
+      "date_seen": "2026-12-23",
+      "notes": "Estimate used 2 for a 2-string system."
+    },
+    {
+      "group": "dc_side",
+      "item": "DC MCB 4P 20 A 1000 V",
+      "brand": "TOMZN",
+      "model": null,
+      "key_specs": {
+        "rating_a": 20,
+        "poles": 4,
+        "voltage_v": 1000
+      },
+      "unit": "piece",
+      "price_php_min": 980,
+      "price_php_max": 980,
+      "price_basis": "per piece, Shopee",
+      "seller": "Shopee - GGB SOLAR PRODUCTS",
+      "source_url": "https://ph.biggo.com/s/tomzn%20dc%20breaker/",
+      "date_seen": "2026-12-23",
+      "notes": "Marketplace listing price seen via BigGo PH aggregator (Dec 2026 snapshot). Marketplace prices are volatile and many listings are drop-ship relists with inflated prices; verify on the listing."
+    },
+    {
+      "group": "dc_side",
+      "item": "DC MCB 2P 1000 V 80/100/125 A",
+      "brand": "TOMZN",
+      "model": null,
+      "key_specs": {
+        "rating_a": "80/100/125",
+        "poles": 2,
+        "voltage_v": 1000
+      },
+      "unit": "piece",
+      "price_php_min": 618,
+      "price_php_max": 1312,
+      "price_basis": "per piece, variant range (125 A shown at 1,053), Shopee",
+      "seller": "Shopee - Brand Choice",
+      "source_url": "https://ph.biggo.com/s/tomzn%20dc%20breaker/",
+      "date_seen": "2026-12-23",
+      "notes": "Marketplace listing price seen via BigGo PH aggregator (Dec 2026 snapshot). Marketplace prices are volatile and many listings are drop-ship relists with inflated prices; verify on the listing."
+    },
+    {
+      "group": "dc_side",
+      "item": "PV dedicated DC circuit breaker",
+      "brand": "Suntree",
+      "model": null,
+      "key_specs": {
+        "rating_a": null,
+        "voltage_v": null
+      },
+      "unit": "piece",
+      "price_php_min": 2026,
+      "price_php_max": 2026,
+      "price_basis": "per piece, Lazada flagship store",
+      "seller": "Lazada - Suntree Flagship Store",
+      "source_url": "https://ph.biggo.com/s/dc%20breaker/",
+      "date_seen": "2026-12-23",
+      "notes": "Marketplace listing price seen via BigGo PH aggregator (Dec 2026 snapshot). Marketplace prices are volatile and many listings are drop-ship relists with inflated prices; verify on the listing. Rating/variant not shown in the aggregator title."
+    },
+    {
+      "group": "dc_side",
+      "item": "DC breaker YCB8-63PV",
+      "brand": "CNC Electric",
+      "model": "YCB8-63PV",
+      "key_specs": {},
+      "unit": "piece",
+      "price_php_min": null,
+      "price_php_max": null,
+      "price_basis": null,
+      "seller": "Sungrid Energy (sungrid.com.ph, 'Retailers Pricelist')",
+      "source_url": "https://sungrid.com.ph/shop/cnc-dc-breaker-ycb8-63pv-26",
+      "date_seen": "2026-12-23",
+      "notes": "Listed by Sungrid but no price shown (quote on request). Same for CNC YCB8-125PV, CNC DC isolator, CNC combiner box, CNC YCS6-B DC/AC SPD, CNC YCQ1B-63 ATS."
+    },
+    {
+      "group": "dc_side",
+      "item": "DC isolator switch IP66",
+      "brand": null,
+      "model": null,
+      "key_specs": {
+        "ip": "IP66"
+      },
+      "unit": "piece",
+      "price_php_min": 2100,
+      "price_php_max": 2100,
+      "price_basis": "per piece",
+      "seller": "LakaSolar Philippines (lakasolar.ph)",
+      "source_url": "https://lakasolar.ph/shop/product/ip66-dc-isolator-switch",
+      "date_seen": "2026-12-23",
+      "notes": "Rule of thumb: 1 two-pole DC breaker or isolator per string/MPPT input, rated >= 1.25 x Isc and >= max system Voc. Solar Leyte quoted the same item at 2,100 (4 for a 4-string array)."
+    },
+    {
+      "group": "dc_side",
+      "item": "PV array DC isolator switch",
+      "brand": "Suntree",
+      "model": "SISO-40",
+      "key_specs": {
+        "rating_a": 40
+      },
+      "unit": "piece",
+      "price_php_min": 3750,
+      "price_php_max": 3750,
+      "price_basis": "per piece",
+      "seller": "LakaSolar Philippines (lakasolar.ph)",
+      "source_url": "https://lakasolar.ph/shop/product/suntree-siso-40-pv-array-dc-isolator-switch",
+      "date_seen": "2026-12-23",
+      "notes": "Rule of thumb: 1 two-pole DC breaker or isolator per string/MPPT input, rated >= 1.25 x Isc and >= max system Voc."
+    },
+    {
+      "group": "dc_side",
+      "item": "PV DC fuse (gPV)",
+      "brand": null,
+      "model": null,
+      "key_specs": {
+        "rating_a": "any, same price"
+      },
+      "unit": "piece",
+      "price_php_min": 50,
+      "price_php_max": 50,
+      "price_basis": "per fuse, same price regardless of ampere rating",
+      "seller": "Anak Araw (anakaraw.com)",
+      "source_url": "https://anakaraw.com/index.php?rt=product/product&path=94&product_id=246",
+      "date_seen": "2026-12-23",
+      "notes": "Rule of thumb: string fuses are needed only when 3 or more strings are paralleled; 2 fuses (+ and -) per string, rated 1.5-2 x Isc (commonly 15-25 A gPV 10x38)."
+    },
+    {
+      "group": "dc_side",
+      "item": "PV DC fuse 1000 V 6-30 A",
+      "brand": null,
+      "model": null,
+      "key_specs": {
+        "rating_a": "6-30",
+        "voltage_v": 1000
+      },
+      "unit": "piece",
+      "price_php_min": 151,
+      "price_php_max": 199,
+      "price_basis": "per piece, Shopee (overseas seller)",
+      "seller": "Shopee - fugastore.ph",
+      "source_url": "https://ph.biggo.com/s/solar%20dc%20fuse%201000v/",
+      "date_seen": "2026-12-23",
+      "notes": "Marketplace listing price seen via BigGo PH aggregator (Dec 2026 snapshot). Marketplace prices are volatile and many listings are drop-ship relists with inflated prices; verify on the listing. Rule of thumb: string fuses are needed only when 3 or more strings are paralleled; 2 fuses (+ and -) per string, rated 1.5-2 x Isc (commonly 15-25 A gPV 10x38)."
+    },
+    {
+      "group": "dc_side",
+      "item": "DC fuse holder",
+      "brand": "Suntree",
+      "model": "SRD-30",
+      "key_specs": {
+        "rating_a": 30
+      },
+      "unit": "piece",
+      "price_php_min": 550,
+      "price_php_max": 550,
+      "price_basis": "per piece",
+      "seller": "LakaSolar Philippines (lakasolar.ph)",
+      "source_url": "https://lakasolar.ph/shop/product/suntree-srd-30-dc-fuse-holder",
+      "date_seen": "2026-12-23",
+      "notes": "Rule of thumb: string fuses are needed only when 3 or more strings are paralleled; 2 fuses (+ and -) per string, rated 1.5-2 x Isc (commonly 15-25 A gPV 10x38)."
+    },
+    {
+      "group": "dc_side",
+      "item": "PV fuse holder 1500 VDC 40 A",
+      "brand": null,
+      "model": null,
+      "key_specs": {
+        "rating_a": 40,
+        "voltage_v": 1500
+      },
+      "unit": "piece",
+      "price_php_min": 350,
+      "price_php_max": 350,
+      "price_basis": "per piece",
+      "seller": "Anak Araw (anakaraw.com)",
+      "source_url": "https://anakaraw.com/index.php?rt=product/product&path=94&product_id=270",
+      "date_seen": "2026-12-23",
+      "notes": "A DC fuse box including 1 fuse is described at 175 in the same category."
+    },
+    {
+      "group": "dc_side",
+      "item": "DC SPD (standard)",
+      "brand": null,
+      "model": null,
+      "key_specs": {},
+      "unit": "piece",
+      "price_php_min": 700,
+      "price_php_max": 700,
+      "price_basis": "per piece",
+      "seller": "Solar Mall PH (solarmallph.com.ph)",
+      "source_url": "https://solarmallph.com.ph/",
+      "date_seen": "2026-12-23",
+      "notes": "Solar Mall PH price sheet, page says updated 2026-06-21. Sheet has no brand/model column. Rule of thumb: 1 DC SPD (Type 2, 40 kA) per MPPT input or per combiner output."
+    },
+    {
+      "group": "dc_side",
+      "item": "DC surge protector",
+      "brand": "Taxnelle",
+      "model": null,
+      "key_specs": {},
+      "unit": "piece",
+      "price_php_min": 600,
+      "price_php_max": 600,
+      "price_basis": "per piece, as of 2026-10-27",
+      "seller": "Reflections Solar Solutions (RSS), as quoted by Solar Leyte",
+      "source_url": "https://solarleyte.com/posts/20kw-solar-system-price-philippines",
+      "date_seen": "2026-12-23",
+      "notes": "Rule of thumb: 1 DC SPD (Type 2, 40 kA) per MPPT input or per combiner output. Brand as spelled in source."
+    },
+    {
+      "group": "dc_side",
+      "item": "DC SPD 40 kA, 500/800 V 2P or 1000 V 3P",
+      "brand": "Suntree",
+      "model": null,
+      "key_specs": {
+        "imax_ka": 40,
+        "voltage_v": "500/800/1000",
+        "poles": "2/3"
+      },
+      "unit": "piece",
+      "price_php_min": 1360,
+      "price_php_max": 3190,
+      "price_basis": "per piece, variant range, Shopee",
+      "seller": "Shopee - suntree.manila.ph",
+      "source_url": "https://ph.biggo.com/s/suntree%20dc%20spd/",
+      "date_seen": "2026-12-23",
+      "notes": "Marketplace listing price seen via BigGo PH aggregator (Dec 2026 snapshot). Marketplace prices are volatile and many listings are drop-ship relists with inflated prices; verify on the listing. Solar Bright (Lipa) lists the same range at 1,450-3,050; replacement cartridge only 250-580."
+    },
+    {
+      "group": "dc_side",
+      "item": "DC SPD Class II 1000 VDC 40 kA",
+      "brand": null,
+      "model": null,
+      "key_specs": {
+        "imax_ka": 40,
+        "voltage_v": 1000
+      },
+      "unit": "piece",
+      "price_php_min": 2800,
+      "price_php_max": 2800,
+      "price_basis": "budget estimate per piece",
+      "seller": "Engineering estimate (filipinoengineer.com BOM, 2026-04-20), not a shop listing",
+      "source_url": "https://filipinoengineer.com/blog/2026/04/bill-of-materials-and-installed-cost-estimate-5-5-kwp-rooftop-solar-pv-system.html",
+      "date_seen": "2026-12-23",
+      "notes": "Rule of thumb: 1 DC SPD (Type 2, 40 kA) per MPPT input or per combiner output."
+    },
+    {
+      "group": "dc_side",
+      "item": "PV combiner box 4 in 1 out",
+      "brand": "YRO",
+      "model": null,
+      "key_specs": {
+        "inputs": 4,
+        "outputs": 1,
+        "ip": "IP65/IP66",
+        "contents": "fuses, breaker, SPD, ground wire"
+      },
+      "unit": "piece",
+      "price_php_min": 5040,
+      "price_php_max": 5040,
+      "price_basis": "per piece",
+      "seller": "LakaSolar Philippines (lakasolar.ph)",
+      "source_url": "https://lakasolar.ph/shop/product/yro-4-in-1-out-pv-combiner-box",
+      "date_seen": "2026-12-23",
+      "notes": "Voltage/current ratings not listed. Rule of thumb: a combiner is needed when strings exceed inverter MPPT inputs."
+    },
+    {
+      "group": "dc_side",
+      "item": "PV combiner box 8 in 1 out, 1000 VDC IP65",
+      "brand": null,
+      "model": null,
+      "key_specs": {
+        "inputs": 8,
+        "outputs": 1,
+        "voltage_v": 1000,
+        "ip": "IP65"
+      },
+      "unit": "piece",
+      "price_php_min": 16750,
+      "price_php_max": 16750,
+      "price_basis": "per piece",
+      "seller": "LakaSolar Philippines (lakasolar.ph)",
+      "source_url": "https://lakasolar.ph/shop/product/waterproof-8-in-1-out-pv-combiner-box",
+      "date_seen": "2026-12-23",
+      "notes": "A 6-in-2-out box is 28,500."
+    },
+    {
+      "group": "dc_side",
+      "item": "DC combiner/disconnect box, 2-string, 1000 VDC",
+      "brand": null,
+      "model": null,
+      "key_specs": {
+        "inputs": 2,
+        "voltage_v": 1000
+      },
+      "unit": "piece",
+      "price_php_min": 3500,
+      "price_php_max": 3500,
+      "price_basis": "budget estimate per piece",
+      "seller": "Engineering estimate (filipinoengineer.com BOM, 2026-04-20), not a shop listing",
+      "source_url": "https://filipinoengineer.com/blog/2026/04/bill-of-materials-and-installed-cost-estimate-5-5-kwp-rooftop-solar-pv-system.html",
+      "date_seen": "2026-12-23",
+      "notes": ""
+    },
+    {
+      "group": "dc_side",
+      "item": "Feeo-brand DC breaker / SPD",
+      "brand": "Feeo",
+      "model": null,
+      "key_specs": {},
+      "unit": "piece",
+      "price_php_min": null,
+      "price_php_max": null,
+      "price_basis": null,
+      "seller": null,
+      "source_url": null,
+      "date_seen": "2026-12-23",
+      "notes": "NOT FOUND: no Philippine peso listing for Feeo DC breakers or SPDs was seen (only a Feeo ATS, listed under ac_side)."
+    },
+    {
+      "group": "battery_side",
+      "item": "Battery cable 25 mm2 dual core (black/red), per metre",
+      "brand": null,
+      "model": "P-Series",
+      "key_specs": {
+        "size_mm2": 25,
+        "cores": 2
+      },
+      "unit": "metre",
+      "price_php_min": 1200,
+      "price_php_max": 1200,
+      "price_basis": "per metre as displayed",
+      "seller": "LakaSolar Philippines (lakasolar.ph)",
+      "source_url": "https://lakasolar.ph/shop/product/p-series-battery-cable-25-mm2-per-meter",
+      "date_seen": "2026-12-23",
+      "notes": "WEAK: 1,200/m looks high and the same 1,200 figure appeared on another LakaSolar cable page with garbled per-size prices; confirm with seller. Rule of thumb: a 48 V 5 kW inverter draws ~105-120 A so needs >= 35 mm2; 25 mm2 suits <= 100 A; keep each run under ~2 m."
+    },
+    {
+      "group": "battery_side",
+      "item": "Battery cable 35 mm2 / 50 mm2, per metre",
+      "brand": null,
+      "model": null,
+      "key_specs": {
+        "size_mm2": "35/50"
+      },
+      "unit": "metre",
+      "price_php_min": null,
+      "price_php_max": null,
+      "price_basis": null,
+      "seller": "Solar Mall PH (solarmallph.com.ph)",
+      "source_url": "https://solarmallph.com.ph/",
+      "date_seen": "2026-12-23",
+      "notes": "Listed by Solar Mall PH as 'message for price' - no published price. No other per-metre PH price found for 35/50/70 mm2 battery cable."
+    },
+    {
+      "group": "battery_side",
+      "item": "Battery cable with terminal lugs, up to 50 mm2",
+      "brand": null,
+      "model": null,
+      "key_specs": {
+        "size_mm2": "up to 50",
+        "length_m": null
+      },
+      "unit": "piece",
+      "price_php_min": 223,
+      "price_php_max": 331,
+      "price_basis": "per pre-made cable, variant range (red 50 mm2 at 331), Shopee",
+      "seller": "Shopee - Leap Electric Solar Services",
+      "source_url": "https://ph.biggo.com/s/battery%20cable%20lug/",
+      "date_seen": "2026-12-23",
+      "notes": "Marketplace listing price seen via BigGo PH aggregator (Dec 2026 snapshot). Marketplace prices are volatile and many listings are drop-ship relists with inflated prices; verify on the listing. Length not stated in aggregator title."
+    },
+    {
+      "group": "battery_side",
+      "item": "Copper cable lug SC-50-10",
+      "brand": null,
+      "model": "SC50-10",
+      "key_specs": {
+        "size_mm2": 50,
+        "stud": "M10"
+      },
+      "unit": "piece",
+      "price_php_min": 93,
+      "price_php_max": 93,
+      "price_basis": "per piece (variant; listing range 93-293), Shopee",
+      "seller": "Shopee - Factory direct store1688",
+      "source_url": "https://ph.biggo.com/s/battery%20cable%20lug/",
+      "date_seen": "2026-12-23",
+      "notes": "Marketplace listing price seen via BigGo PH aggregator (Dec 2026 snapshot). Marketplace prices are volatile and many listings are drop-ship relists with inflated prices; verify on the listing. Rule of thumb: 2 lugs per cable (4 per battery-inverter pair)."
+    },
+    {
+      "group": "battery_side",
+      "item": "Copper cable lugs SC series (small to medium sizes)",
+      "brand": null,
+      "model": "SC",
+      "key_specs": {
+        "size_mm2": "6 and up"
+      },
+      "unit": "piece",
+      "price_php_min": 10,
+      "price_php_max": 60,
+      "price_basis": "per piece, variant range, Shopee",
+      "seller": "Shopee - EtoBahay",
+      "source_url": "https://ph.biggo.com/s/battery%20cable%20lug/",
+      "date_seen": "2026-12-23",
+      "notes": "Marketplace listing price seen via BigGo PH aggregator (Dec 2026 snapshot). Marketplace prices are volatile and many listings are drop-ship relists with inflated prices; verify on the listing."
+    },
+    {
+      "group": "battery_side",
+      "item": "Busbar terminal block / power distribution stud, 250 A",
+      "brand": null,
+      "model": null,
+      "key_specs": {
+        "rating_a": 250
+      },
+      "unit": "piece",
+      "price_php_min": 259,
+      "price_php_max": 955,
+      "price_basis": "per piece, variant range, Shopee",
+      "seller": "Shopee - Lush-Living",
+      "source_url": "https://ph.biggo.com/s/busbar%20battery/",
+      "date_seen": "2026-12-23",
+      "notes": "Marketplace listing price seen via BigGo PH aggregator (Dec 2026 snapshot). Marketplace prices are volatile and many listings are drop-ship relists with inflated prices; verify on the listing. Rule of thumb: 1 positive + 1 negative busbar when paralleling 2 or more batteries or inverters."
+    },
+    {
+      "group": "battery_side",
+      "item": "Flat copper battery busbar link (M6 holes)",
+      "brand": null,
+      "model": null,
+      "key_specs": {
+        "material": "nickel-plated / red copper",
+        "stud": "M6"
+      },
+      "unit": "piece",
+      "price_php_min": 69,
+      "price_php_max": 377,
+      "price_basis": "per piece, variant range, Shopee",
+      "seller": "Shopee - cleighteen8h.ph / ourealxq.ph",
+      "source_url": "https://ph.biggo.com/s/busbar%20battery/",
+      "date_seen": "2026-12-23",
+      "notes": "Marketplace listing price seen via BigGo PH aggregator (Dec 2026 snapshot). Marketplace prices are volatile and many listings are drop-ship relists with inflated prices; verify on the listing. Cell-to-cell links for DIY LiFePO4 packs."
+    },
+    {
+      "group": "battery_side",
+      "item": "Battery combiner box 1 in 4 out with 160 A / 225 A MCCB and busbar",
+      "brand": "Suntree",
+      "model": null,
+      "key_specs": {
+        "voltage_v": 500,
+        "rating_a": "160/225",
+        "poles": 2,
+        "ways": 4
+      },
+      "unit": "piece",
+      "price_php_min": 3500,
+      "price_php_max": 3500,
+      "price_basis": "per piece",
+      "seller": "LakaSolar Philippines (lakasolar.ph)",
+      "source_url": "https://lakasolar.ph/shop/product/suntree-battery-combiner-box-1-in-4-out",
+      "date_seen": "2026-12-23",
+      "notes": "Parallels up to 4 batteries; cables not included."
+    },
+    {
+      "group": "battery_side",
+      "item": "Class T fuse with block, 150 A",
+      "brand": null,
+      "model": null,
+      "key_specs": {
+        "rating_a": 150,
+        "voltage_v": 150
+      },
+      "unit": "set",
+      "price_php_min": 695,
+      "price_php_max": 925,
+      "price_basis": "per fuse + holder, Shopee/Lazada",
+      "seller": "Shopee/Lazada sellers (hzsxjdza.ph, REC MALL and others)",
+      "source_url": "https://ph.biggo.com/s/class%20t%20fuse/",
+      "date_seen": "2026-12-23",
+      "notes": "Marketplace listing price seen via BigGo PH aggregator (Dec 2026 snapshot). Marketplace prices are volatile and many listings are drop-ship relists with inflated prices; verify on the listing. Unbranded imports - interrupt rating unverified. Rule of thumb: 1 Class T fuse per lithium battery bank positive, rated ~1.25 x max inverter DC current."
+    },
+    {
+      "group": "battery_side",
+      "item": "Class T fuse holder with 250 A fuse",
+      "brand": null,
+      "model": null,
+      "key_specs": {
+        "rating_a": 250,
+        "voltage_v": 500
+      },
+      "unit": "set",
+      "price_php_min": 739,
+      "price_php_max": 990,
+      "price_basis": "per set, Lazada",
+      "seller": "Lazada sellers (OOS MALL, JonesMayer, All tool store)",
+      "source_url": "https://ph.biggo.com/s/class%20t%20fuse/",
+      "date_seen": "2026-12-23",
+      "notes": "Marketplace listing price seen via BigGo PH aggregator (Dec 2026 snapshot). Marketplace prices are volatile and many listings are drop-ship relists with inflated prices; verify on the listing."
+    },
+    {
+      "group": "battery_side",
+      "item": "Class T fuse 225 A",
+      "brand": "BEP",
+      "model": null,
+      "key_specs": {
+        "rating_a": 225
+      },
+      "unit": "piece",
+      "price_php_min": 5049,
+      "price_php_max": 5049,
+      "price_basis": "per fuse, Shopee",
+      "seller": "Shopee - marinesuppliesasiaxm.ph",
+      "source_url": "https://ph.biggo.com/s/class%20t%20fuse/",
+      "date_seen": "2026-12-23",
+      "notes": "Marketplace listing price seen via BigGo PH aggregator (Dec 2026 snapshot). Marketplace prices are volatile and many listings are drop-ship relists with inflated prices; verify on the listing. Branded marine-grade reference price."
+    },
+    {
+      "group": "battery_side",
+      "item": "MEGA fuse 100-250 A",
+      "brand": "BF2",
+      "model": null,
+      "key_specs": {
+        "rating_a": "100/125/150/250",
+        "voltage_v": null
+      },
+      "unit": "piece",
+      "price_php_min": 383,
+      "price_php_max": 463,
+      "price_basis": "per fuse, Shopee",
+      "seller": "Shopee - sparepart.forklift.ph / riccoongfy.ph",
+      "source_url": "https://ph.biggo.com/s/mega%20fuse/",
+      "date_seen": "2026-12-23",
+      "notes": "Marketplace listing price seen via BigGo PH aggregator (Dec 2026 snapshot). Marketplace prices are volatile and many listings are drop-ship relists with inflated prices; verify on the listing. Forklift-type MEGA fuses; voltage rating not stated (48 V systems need 58 V or 70 V rated fuses)."
+    },
+    {
+      "group": "battery_side",
+      "item": "ANL fuse holder with fuse",
+      "brand": null,
+      "model": null,
+      "key_specs": {
+        "rating_a": "various"
+      },
+      "unit": "set",
+      "price_php_min": 59,
+      "price_php_max": 196,
+      "price_basis": "per set, variant range, Shopee",
+      "seller": "Shopee - Maston Tool",
+      "source_url": "https://ph.biggo.com/s/anl%20fuse%20holder/",
+      "date_seen": "2026-12-23",
+      "notes": "Marketplace listing price seen via BigGo PH aggregator (Dec 2026 snapshot). Marketplace prices are volatile and many listings are drop-ship relists with inflated prices; verify on the listing. Car-audio grade (typically 32 V) - not suitable for 48 V lithium banks. Another holder listing at 646."
+    },
+    {
+      "group": "battery_side",
+      "item": "DC MCCB 100 A (battery breaker)",
+      "brand": null,
+      "model": null,
+      "key_specs": {
+        "rating_a": 100
+      },
+      "unit": "piece",
+      "price_php_min": 1500,
+      "price_php_max": 1500,
+      "price_basis": "per piece",
+      "seller": "Solar Mall PH (solarmallph.com.ph)",
+      "source_url": "https://solarmallph.com.ph/",
+      "date_seen": "2026-12-23",
+      "notes": "Solar Mall PH price sheet, page says updated 2026-06-21. Sheet has no brand/model column. Rule of thumb: 1 two-pole battery breaker per battery (or per bank), rated ~1.25 x max continuous inverter DC current (5 kW at 48 V is about 105 A, so 125-160 A)."
+    },
+    {
+      "group": "battery_side",
+      "item": "DC MCCB 250 A (battery breaker)",
+      "brand": null,
+      "model": null,
+      "key_specs": {
+        "rating_a": 250
+      },
+      "unit": "piece",
+      "price_php_min": 2500,
+      "price_php_max": 2500,
+      "price_basis": "per piece",
+      "seller": "Solar Mall PH (solarmallph.com.ph)",
+      "source_url": "https://solarmallph.com.ph/",
+      "date_seen": "2026-12-23",
+      "notes": "Solar Mall PH price sheet, page says updated 2026-06-21. Sheet has no brand/model column. 125 A and 160 A are 'message for price'."
+    },
+    {
+      "group": "battery_side",
+      "item": "DC breaker 2P 125 A 500 V 6 kA",
+      "brand": null,
+      "model": null,
+      "key_specs": {
+        "rating_a": 125,
+        "poles": 2,
+        "voltage_v": 500
+      },
+      "unit": "piece",
+      "price_php_min": 1400,
+      "price_php_max": 1400,
+      "price_basis": "per piece",
+      "seller": "Solar Hub PH (solarhub.ph)",
+      "source_url": "https://www.solarhub.ph/products/dc-breaker-125a-2p-550v-6ka-curve-c/",
+      "date_seen": "2026-12-23",
+      "notes": "STALE: search index reported this page as roughly 6 years old; treat as a floor price only."
+    },
+    {
+      "group": "battery_side",
+      "item": "DC MCCB 2P 1000 V 100 A",
+      "brand": "TOMZN",
+      "model": null,
+      "key_specs": {
+        "rating_a": 100,
+        "poles": 2,
+        "voltage_v": 1000
+      },
+      "unit": "piece",
+      "price_php_min": 1709,
+      "price_php_max": 3014,
+      "price_basis": "per piece, range across sellers, Shopee",
+      "seller": "Shopee sellers (several)",
+      "source_url": "https://ph.biggo.com/s/tomzn%20dc%20breaker/",
+      "date_seen": "2026-12-23",
+      "notes": "Marketplace listing price seen via BigGo PH aggregator (Dec 2026 snapshot). Marketplace prices are volatile and many listings are drop-ship relists with inflated prices; verify on the listing. Rule of thumb: 1 two-pole battery breaker per battery (or per bank), rated ~1.25 x max continuous inverter DC current (5 kW at 48 V is about 105 A, so 125-160 A)."
+    },
+    {
+      "group": "battery_side",
+      "item": "SmartShunt 500 A / 50 mV battery monitor",
+      "brand": "Victron Energy",
+      "model": "SmartShunt 500A",
+      "key_specs": {
+        "rating_a": 500,
+        "bluetooth": true
+      },
+      "unit": "piece",
+      "price_php_min": 7360,
+      "price_php_max": 9656,
+      "price_basis": "per piece: 7,360 Lazada (IP65 version), 9,656 Shopee",
+      "seller": "Lazada - Octopower; Shopee - marinesuppliesasiaxm.ph",
+      "source_url": "https://ph.biggo.com/s/victron%20smartshunt/",
+      "date_seen": "2026-12-23",
+      "notes": "Marketplace listing price seen via BigGo PH aggregator (Dec 2026 snapshot). Marketplace prices are volatile and many listings are drop-ship relists with inflated prices; verify on the listing. SmartShunt 300 A IP65 is 5,280 (Octopower). Optional - most LiFePO4 rack batteries report state of charge via BMS. 1 per battery bank."
+    },
+    {
+      "group": "ac_side",
+      "item": "AC MCB DZ47-63 C20 / C32 / C63",
+      "brand": null,
+      "model": "DZ47-63",
+      "key_specs": {
+        "rating_a": "20/32/63"
+      },
+      "unit": "piece",
+      "price_php_min": 900,
+      "price_php_max": 900,
+      "price_basis": "per piece (shop card)",
+      "seller": "Solar Mall PH (solarmallph.com.ph)",
+      "source_url": "https://solarmallph.com.ph/",
+      "date_seen": "2026-12-23",
+      "notes": "Solar Mall PH price sheet, page says updated 2026-06-21. Sheet has no brand/model column. Rule of thumb: 1 two-pole AC breaker at inverter output rated >= 1.25 x inverter max AC current (5 kW at 230 V is about 22 A, so 32 A); hybrids also need grid-input and load-output breakers."
+    },
+    {
+      "group": "ac_side",
+      "item": "AC circuit breaker 2P 40 A",
+      "brand": null,
+      "model": null,
+      "key_specs": {
+        "rating_a": 40,
+        "poles": 2
+      },
+      "unit": "piece",
+      "price_php_min": 1000,
+      "price_php_max": 1000,
+      "price_basis": "per piece",
+      "seller": "LakaSolar Philippines (lakasolar.ph)",
+      "source_url": "https://lakasolar.ph/shop/product/ac-2p-circuit-breaker-40a",
+      "date_seen": "2026-12-23",
+      "notes": "Rule of thumb: 1 two-pole AC breaker at inverter output rated >= 1.25 x inverter max AC current (5 kW at 230 V is about 22 A, so 32 A); hybrids also need grid-input and load-output breakers."
+    },
+    {
+      "group": "ac_side",
+      "item": "AC MCB 3P 63 A",
+      "brand": "Phsolar (seller)",
+      "model": null,
+      "key_specs": {
+        "rating_a": 63,
+        "poles": 3
+      },
+      "unit": "piece",
+      "price_php_min": 430,
+      "price_php_max": 430,
+      "price_basis": "per piece, as of 2026-10-27",
+      "seller": "Phsolar, as quoted by Solar Leyte",
+      "source_url": "https://solarleyte.com/posts/20kw-solar-system-price-philippines",
+      "date_seen": "2026-12-23",
+      "notes": "Three-phase example."
+    },
+    {
+      "group": "ac_side",
+      "item": "Miniature circuit breaker 2P 16 A",
+      "brand": "Chint",
+      "model": null,
+      "key_specs": {
+        "rating_a": 16,
+        "poles": 2,
+        "breaking_ka": 4.5
+      },
+      "unit": "piece",
+      "price_php_min": 480,
+      "price_php_max": 595,
+      "price_basis": "per piece, Shopee",
+      "seller": "Shopee - JDG.Lighting.Supply / wise.essentials",
+      "source_url": "https://ph.biggo.com/s/chint%20breaker/",
+      "date_seen": "2026-12-23",
+      "notes": "Marketplace listing price seen via BigGo PH aggregator (Dec 2026 snapshot). Marketplace prices are volatile and many listings are drop-ship relists with inflated prices; verify on the listing. Larger ratings cost more (listing ranges go to 2,050)."
+    },
+    {
+      "group": "ac_side",
+      "item": "Miniature circuit breaker 2P 80-125 A",
+      "brand": "Chint",
+      "model": null,
+      "key_specs": {
+        "rating_a": "80/100/125",
+        "poles": 2
+      },
+      "unit": "piece",
+      "price_php_min": 1975,
+      "price_php_max": 2100,
+      "price_basis": "per piece, Lazada",
+      "seller": "Lazada - Nitz Electrical Needs Shop / Drei Electrical Online Shop",
+      "source_url": "https://ph.biggo.com/s/chint%20breaker/",
+      "date_seen": "2026-12-23",
+      "notes": "Marketplace listing price seen via BigGo PH aggregator (Dec 2026 snapshot). Marketplace prices are volatile and many listings are drop-ship relists with inflated prices; verify on the listing."
+    },
+    {
+      "group": "ac_side",
+      "item": "Main circuit breaker 2P 40-63 A",
+      "brand": "Schneider Electric",
+      "model": "Easy9",
+      "key_specs": {
+        "rating_a": "40-63",
+        "poles": 2
+      },
+      "unit": "piece",
+      "price_php_min": 1289,
+      "price_php_max": 2336,
+      "price_basis": "per piece, two Shopee listings",
+      "seller": "Shopee sellers",
+      "source_url": "https://ph.biggo.com/s/schneider%20breaker%202p/",
+      "date_seen": "2026-12-23",
+      "notes": "Marketplace listing price seen via BigGo PH aggregator (Dec 2026 snapshot). Marketplace prices are volatile and many listings are drop-ship relists with inflated prices; verify on the listing. Seller names look like drop-ship accounts; treat as indicative."
+    },
+    {
+      "group": "ac_side",
+      "item": "MCB 1P C2-C63",
+      "brand": "Schneider Electric",
+      "model": "Domae",
+      "key_specs": {
+        "rating_a": "2-63",
+        "poles": 1
+      },
+      "unit": "piece",
+      "price_php_min": 675,
+      "price_php_max": 1627,
+      "price_basis": "per piece, variant range, Shopee",
+      "seller": "Shopee - listrikrajajt.ph",
+      "source_url": "https://ph.biggo.com/s/schneider%20breaker%202p/",
+      "date_seen": "2026-12-23",
+      "notes": "Marketplace listing price seen via BigGo PH aggregator (Dec 2026 snapshot). Marketplace prices are volatile and many listings are drop-ship relists with inflated prices; verify on the listing."
+    },
+    {
+      "group": "ac_side",
+      "item": "ABB miniature circuit breaker",
+      "brand": "ABB",
+      "model": null,
+      "key_specs": {},
+      "unit": "piece",
+      "price_php_min": null,
+      "price_php_max": null,
+      "price_basis": null,
+      "seller": null,
+      "source_url": null,
+      "date_seen": "2026-12-23",
+      "notes": "NOT FOUND: no Philippine peso price for ABB residential MCBs was seen. RS Philippines lists ABB breakers (e.g. https://ph.rs-online.com/web/p/mcbs/0721129) but no price was captured."
+    },
+    {
+      "group": "ac_side",
+      "item": "Royu / Omni circuit breakers and panel boards",
+      "brand": "Royu / Omni",
+      "model": null,
+      "key_specs": {},
+      "unit": "piece",
+      "price_php_min": null,
+      "price_php_max": null,
+      "price_basis": null,
+      "seller": null,
+      "source_url": null,
+      "date_seen": "2026-12-23",
+      "notes": "NOT FOUND: Royu price-list PDF returned 404 and Shopify hardware stores (Buildmate, Felco, Winland, BuildWell) rate-limited requests. Omni prices not found."
+    },
+    {
+      "group": "ac_side",
+      "item": "RCCB/ELCB 32 A 30 mA 2P",
+      "brand": null,
+      "model": null,
+      "key_specs": {
+        "rating_a": 32,
+        "sensitivity_ma": 30,
+        "poles": 2
+      },
+      "unit": "piece",
+      "price_php_min": 2800,
+      "price_php_max": 2800,
+      "price_basis": "budget estimate per piece",
+      "seller": "Engineering estimate (filipinoengineer.com BOM, 2026-04-20), not a shop listing",
+      "source_url": "https://filipinoengineer.com/blog/2026/04/bill-of-materials-and-installed-cost-estimate-5-5-kwp-rooftop-solar-pv-system.html",
+      "date_seen": "2026-12-23",
+      "notes": "1 per inverter AC output where required."
+    },
+    {
+      "group": "ac_side",
+      "item": "AC SPD BDP-40",
+      "brand": null,
+      "model": "BDP-40",
+      "key_specs": {
+        "imax_ka": 40
+      },
+      "unit": "piece",
+      "price_php_min": 650,
+      "price_php_max": 700,
+      "price_basis": "per piece",
+      "seller": "Solar Mall PH (solarmallph.com.ph)",
+      "source_url": "https://solarmallph.com.ph/",
+      "date_seen": "2026-12-23",
+      "notes": "Solar Mall PH price sheet, page says updated 2026-06-21. Sheet has no brand/model column. Rule of thumb: 1 AC SPD at inverter AC output / main panel."
+    },
+    {
+      "group": "ac_side",
+      "item": "AC SPD 3P 40 kA",
+      "brand": "Phsolar (seller)",
+      "model": null,
+      "key_specs": {
+        "imax_ka": 40,
+        "poles": 3
+      },
+      "unit": "piece",
+      "price_php_min": 1000,
+      "price_php_max": 1000,
+      "price_basis": "per piece, as of 2026-10-27",
+      "seller": "Phsolar, as quoted by Solar Leyte",
+      "source_url": "https://solarleyte.com/posts/20kw-solar-system-price-philippines",
+      "date_seen": "2026-12-23",
+      "notes": ""
+    },
+    {
+      "group": "ac_side",
+      "item": "AC SPD Class II 40 kA Type 2",
+      "brand": null,
+      "model": null,
+      "key_specs": {
+        "imax_ka": 40
+      },
+      "unit": "piece",
+      "price_php_min": 2000,
+      "price_php_max": 2000,
+      "price_basis": "budget estimate per piece",
+      "seller": "Engineering estimate (filipinoengineer.com BOM, 2026-04-20), not a shop listing",
+      "source_url": "https://filipinoengineer.com/blog/2026/04/bill-of-materials-and-installed-cost-estimate-5-5-kwp-rooftop-solar-pv-system.html",
+      "date_seen": "2026-12-23",
+      "notes": ""
+    },
+    {
+      "group": "ac_side",
+      "item": "AC isolator switch IP66",
+      "brand": "Suntree",
+      "model": null,
+      "key_specs": {
+        "ip": "IP66"
+      },
+      "unit": "piece",
+      "price_php_min": 1625,
+      "price_php_max": 1625,
+      "price_basis": "per piece",
+      "seller": "LakaSolar Philippines (lakasolar.ph)",
+      "source_url": "https://lakasolar.ph/shop/product/suntree-ip66-ac-isolator-switch",
+      "date_seen": "2026-12-23",
+      "notes": "Utilities commonly require a lockable outdoor solar disconnect for net metering. 1 per system."
+    },
+    {
+      "group": "ac_side",
+      "item": "Automatic transfer switch 63 A",
+      "brand": "Suntree",
+      "model": null,
+      "key_specs": {
+        "rating_a": 63
+      },
+      "unit": "piece",
+      "price_php_min": 8500,
+      "price_php_max": 8500,
+      "price_basis": "per piece",
+      "seller": "LakaSolar Philippines (lakasolar.ph)",
+      "source_url": "https://lakasolar.ph/shop/product/suntree-63a-automatic-transfer-switch",
+      "date_seen": "2026-12-23",
+      "notes": "Rule of thumb: 1 ATS for off-grid/hybrid setups that switch loads between inverter and grid/generator; many hybrid inverters have this built in."
+    },
+    {
+      "group": "ac_side",
+      "item": "ATSE 63 A / 125 A",
+      "brand": null,
+      "model": null,
+      "key_specs": {
+        "rating_a": "63/125"
+      },
+      "unit": "piece",
+      "price_php_min": 2250,
+      "price_php_max": 2300,
+      "price_basis": "per piece (63 A 2,300; 125 A 2,250)",
+      "seller": "Solar Mall PH (solarmallph.com.ph)",
+      "source_url": "https://solarmallph.com.ph/",
+      "date_seen": "2026-12-23",
+      "notes": "Solar Mall PH price sheet, page says updated 2026-06-21. Sheet has no brand/model column. Rule of thumb: 1 ATS for off-grid/hybrid setups that switch loads between inverter and grid/generator; many hybrid inverters have this built in."
+    },
+    {
+      "group": "ac_side",
+      "item": "Dual power automatic transfer switch 63 A",
+      "brand": "Chint (CHNT)",
+      "model": null,
+      "key_specs": {
+        "rating_a": 63
+      },
+      "unit": "piece",
+      "price_php_min": 5339,
+      "price_php_max": 5339,
+      "price_basis": "per piece, Lazada",
+      "seller": "Lazada - CHINT Official",
+      "source_url": "https://ph.biggo.com/s/automatic%20transfer%20switch%2063a/",
+      "date_seen": "2026-12-23",
+      "notes": "Marketplace listing price seen via BigGo PH aggregator (Dec 2026 snapshot). Marketplace prices are volatile and many listings are drop-ship relists with inflated prices; verify on the listing."
+    },
+    {
+      "group": "ac_side",
+      "item": "PV solar ATS 2P 63 A",
+      "brand": "TOMZN",
+      "model": "TOQ7-63",
+      "key_specs": {
+        "rating_a": 63,
+        "poles": 2
+      },
+      "unit": "piece",
+      "price_php_min": 2497,
+      "price_php_max": 2497,
+      "price_basis": "per piece, Lazada",
+      "seller": "Lazada - Sunrays Powered Online Shop",
+      "source_url": "https://ph.biggo.com/s/automatic%20transfer%20switch%2063a/",
+      "date_seen": "2026-12-23",
+      "notes": "Marketplace listing price seen via BigGo PH aggregator (Dec 2026 snapshot). Marketplace prices are volatile and many listings are drop-ship relists with inflated prices; verify on the listing."
+    },
+    {
+      "group": "ac_side",
+      "item": "ATS 2P 63 A",
+      "brand": "Feeo",
+      "model": null,
+      "key_specs": {
+        "rating_a": 63,
+        "poles": 2
+      },
+      "unit": "piece",
+      "price_php_min": 2800,
+      "price_php_max": 2800,
+      "price_basis": "per piece, Lazada",
+      "seller": "Lazada - Caishen1",
+      "source_url": "https://ph.biggo.com/s/automatic%20transfer%20switch%2063a/",
+      "date_seen": "2026-12-23",
+      "notes": "Marketplace listing price seen via BigGo PH aggregator (Dec 2026 snapshot). Marketplace prices are volatile and many listings are drop-ship relists with inflated prices; verify on the listing."
+    },
+    {
+      "group": "ac_side",
+      "item": "ATS 63 A",
+      "brand": "Gechele",
+      "model": null,
+      "key_specs": {
+        "rating_a": 63
+      },
+      "unit": "piece",
+      "price_php_min": 1300,
+      "price_php_max": 1300,
+      "price_basis": "per piece, Shopee",
+      "seller": "Shopee - Dagupan Solar Power.ph",
+      "source_url": "https://ph.biggo.com/s/automatic%20transfer%20switch%2063a/",
+      "date_seen": "2026-12-23",
+      "notes": "Marketplace listing price seen via BigGo PH aggregator (Dec 2026 snapshot). Marketplace prices are volatile and many listings are drop-ship relists with inflated prices; verify on the listing. Other budget generic 63 A ATS on marketplaces: 1,118-2,025."
+    },
+    {
+      "group": "ac_side",
+      "item": "Manual transfer switch 2P (bolt-on, double throw)",
+      "brand": "Koten",
+      "model": null,
+      "key_specs": {
+        "poles": 2,
+        "rating_a": null
+      },
+      "unit": "piece",
+      "price_php_min": 2500,
+      "price_php_max": 2750,
+      "price_basis": "per piece, Lazada",
+      "seller": "Lazada - Nitz Electrical Needs Shop / Angel #24 online store",
+      "source_url": "https://ph.biggo.com/s/manual%20transfer%20switch/",
+      "date_seen": "2026-12-23",
+      "notes": "Marketplace listing price seen via BigGo PH aggregator (Dec 2026 snapshot). Marketplace prices are volatile and many listings are drop-ship relists with inflated prices; verify on the listing. Ampere rating not in title. 100 A Koten MTS listed at 5,575 (Drei Electrical)."
+    },
+    {
+      "group": "ac_side",
+      "item": "Manual transfer switch 32 A (DIN)",
+      "brand": "Sassin",
+      "model": null,
+      "key_specs": {
+        "rating_a": 32
+      },
+      "unit": "piece",
+      "price_php_min": 770,
+      "price_php_max": 870,
+      "price_basis": "per piece, variant range, Shopee",
+      "seller": "Shopee - Toolrex Hardware",
+      "source_url": "https://ph.biggo.com/s/manual%20transfer%20switch/",
+      "date_seen": "2026-12-23",
+      "notes": "Marketplace listing price seen via BigGo PH aggregator (Dec 2026 snapshot). Marketplace prices are volatile and many listings are drop-ship relists with inflated prices; verify on the listing."
+    },
+    {
+      "group": "ac_side",
+      "item": "Distribution box / breaker box 12-way and 18-way",
+      "brand": null,
+      "model": null,
+      "key_specs": {
+        "ways": "12/18"
+      },
+      "unit": "piece",
+      "price_php_min": 700,
+      "price_php_max": 900,
+      "price_basis": "per piece (12-way 700; 18-way 900)",
+      "seller": "Solar Mall PH (solarmallph.com.ph)",
+      "source_url": "https://solarmallph.com.ph/",
+      "date_seen": "2026-12-23",
+      "notes": "Solar Mall PH price sheet, page says updated 2026-06-21. Sheet has no brand/model column. Solar Hub (stale) lists 8/12/18-way at 400/500/785. Rule of thumb: 1 DC box + 1 AC box per inverter."
+    },
+    {
+      "group": "ac_side",
+      "item": "Metal enclosure 30x40 / 50x40 / 50x60 cm",
+      "brand": null,
+      "model": null,
+      "key_specs": {
+        "size_cm": "30x40 / 50x40 / 50x60"
+      },
+      "unit": "piece",
+      "price_php_min": 1700,
+      "price_php_max": 3500,
+      "price_basis": "per piece (1,700 / 2,500 / 3,500)",
+      "seller": "Solar Mall PH (solarmallph.com.ph)",
+      "source_url": "https://solarmallph.com.ph/",
+      "date_seen": "2026-12-23",
+      "notes": "Solar Mall PH price sheet, page says updated 2026-06-21. Sheet has no brand/model column. NEMA 3R enclosure listed at 1,000."
+    },
+    {
+      "group": "ac_side",
+      "item": "Outdoor solar service disconnect enclosure",
+      "brand": null,
+      "model": null,
+      "key_specs": {},
+      "unit": "piece",
+      "price_php_min": 3500,
+      "price_php_max": 3500,
+      "price_basis": "budget estimate per piece",
+      "seller": "Engineering estimate (filipinoengineer.com BOM, 2026-04-20), not a shop listing",
+      "source_url": "https://filipinoengineer.com/blog/2026/04/bill-of-materials-and-installed-cost-estimate-5-5-kwp-rooftop-solar-pv-system.html",
+      "date_seen": "2026-12-23",
+      "notes": ""
+    },
+    {
+      "group": "ac_side",
+      "item": "THHN wire 5.5 mm2, roll",
+      "brand": null,
+      "model": null,
+      "key_specs": {
+        "size_mm2": 5.5,
+        "length_m": null
+      },
+      "unit": "roll",
+      "price_php_min": 11000,
+      "price_php_max": 11000,
+      "price_basis": "per roll, length not stated",
+      "seller": "Solar Mall PH (solarmallph.com.ph)",
+      "source_url": "https://solarmallph.com.ph/",
+      "date_seen": "2026-12-23",
+      "notes": "Solar Mall PH price sheet, page says updated 2026-06-21. Sheet has no brand/model column. Rule of thumb: size inverter AC output wire for 1.25 x max AC current: 3.5 mm2 up to ~20 A, 5.5 mm2 up to ~30 A, 8.0 mm2 up to ~40-50 A; 3 conductors (2 line/neutral + ground) x run length."
+    },
+    {
+      "group": "ac_side",
+      "item": "THHN wire 8.0 mm2, roll",
+      "brand": null,
+      "model": null,
+      "key_specs": {
+        "size_mm2": 8,
+        "length_m": null
+      },
+      "unit": "roll",
+      "price_php_min": 14500,
+      "price_php_max": 14500,
+      "price_basis": "per roll, length not stated",
+      "seller": "Solar Mall PH (solarmallph.com.ph)",
+      "source_url": "https://solarmallph.com.ph/",
+      "date_seen": "2026-12-23",
+      "notes": "Solar Mall PH price sheet, page says updated 2026-06-21. Sheet has no brand/model column."
+    },
+    {
+      "group": "ac_side",
+      "item": "THHN/THWN-2 stranded 3.5 mm2 (#12), 150 m box",
+      "brand": "Phelps Dodge",
+      "model": null,
+      "key_specs": {
+        "size_mm2": 3.5,
+        "length_m": 150
+      },
+      "unit": "roll",
+      "price_php_min": 8530,
+      "price_php_max": 8530,
+      "price_basis": "per 150 m box, Shopee",
+      "seller": "Shopee - MLPG Trading",
+      "source_url": "https://ph.biggo.com/s/phelps%20dodge%20thhn/",
+      "date_seen": "2026-12-23",
+      "notes": "Marketplace listing price seen via BigGo PH aggregator (Dec 2026 snapshot). Marketplace prices are volatile and many listings are drop-ship relists with inflated prices; verify on the listing. Rule of thumb: size inverter AC output wire for 1.25 x max AC current: 3.5 mm2 up to ~20 A, 5.5 mm2 up to ~30 A, 8.0 mm2 up to ~40-50 A; 3 conductors (2 line/neutral + ground) x run length."
+    },
+    {
+      "group": "ac_side",
+      "item": "THHN/THWN stranded 8.0 mm2 (#8), 100 m",
+      "brand": "Royu",
+      "model": "RTN8A",
+      "key_specs": {
+        "size_mm2": 8,
+        "length_m": 100
+      },
+      "unit": "roll",
+      "price_php_min": 5646,
+      "price_php_max": 5646,
+      "price_basis": "per 100 m roll (sale price)",
+      "seller": "Winland Depot (winlanddepot.com)",
+      "source_url": "https://winlanddepot.com/products/royu-by-winland-thhn-thwn-stranded-wire-8-0mm2-08-awg-stranded-100-meters-pure-copper-rtn8a",
+      "date_seen": "2026-12-23",
+      "notes": "Seen in search-result snippet only (site rate-limited direct fetch)."
+    },
+    {
+      "group": "ac_side",
+      "item": "THHN circuit wire 3.5 mm2 (#12 AWG)",
+      "brand": "Royu",
+      "model": null,
+      "key_specs": {
+        "size_mm2": 3.5,
+        "length_m": null
+      },
+      "unit": "roll",
+      "price_php_min": 4554,
+      "price_php_max": 4554,
+      "price_basis": "per roll (regular price); roll length not confirmed",
+      "seller": "Felco Store (felcostore.ph)",
+      "source_url": "https://felcostore.ph/products/royu-thhn-circuit-12-awg",
+      "date_seen": "2026-12-23",
+      "notes": "Seen in search-result snippet only. Royu's March 2024 list price for 3.5 mm2 TW (not THHN) 150 m was 1,980 - outdated."
+    },
+    {
+      "group": "ac_side",
+      "item": "THHN/THWN copper 3.5 mm2",
+      "brand": null,
+      "model": null,
+      "key_specs": {
+        "size_mm2": 3.5
+      },
+      "unit": "metre",
+      "price_php_min": 95,
+      "price_php_max": 95,
+      "price_basis": "budget estimate per metre of 3-wire set",
+      "seller": "Engineering estimate (filipinoengineer.com BOM, 2026-04-20), not a shop listing",
+      "source_url": "https://filipinoengineer.com/blog/2026/04/bill-of-materials-and-installed-cost-estimate-5-5-kwp-rooftop-solar-pv-system.html",
+      "date_seen": "2026-12-23",
+      "notes": ""
+    },
+    {
+      "group": "ac_side",
+      "item": "Flexible conduit hose 20 mm",
+      "brand": null,
+      "model": null,
+      "key_specs": {
+        "diameter_mm": 20
+      },
+      "unit": "metre",
+      "price_php_min": 65,
+      "price_php_max": 65,
+      "price_basis": "per metre",
+      "seller": "Solar Mall PH (solarmallph.com.ph)",
+      "source_url": "https://solarmallph.com.ph/",
+      "date_seen": "2026-12-23",
+      "notes": "Solar Mall PH price sheet, page says updated 2026-06-21. Sheet has no brand/model column. Rule of thumb: conduit length roughly equals cable route length."
+    },
+    {
+      "group": "ac_side",
+      "item": "Cable tray / trunking 2x2 and 2x4",
+      "brand": null,
+      "model": null,
+      "key_specs": {
+        "size": "2x2 / 2x4"
+      },
+      "unit": "piece",
+      "price_php_min": 500,
+      "price_php_max": 700,
+      "price_basis": "per length (2x2 500; 2x4 700); length not stated",
+      "seller": "Solar Mall PH (solarmallph.com.ph)",
+      "source_url": "https://solarmallph.com.ph/",
+      "date_seen": "2026-12-23",
+      "notes": "Solar Mall PH price sheet, page says updated 2026-06-21. Sheet has no brand/model column."
+    },
+    {
+      "group": "ac_side",
+      "item": "HDPE pipe roll 20 / 25 / 32 / 40 mm",
+      "brand": null,
+      "model": null,
+      "key_specs": {
+        "diameter_mm": "20/25/32/40"
+      },
+      "unit": "roll",
+      "price_php_min": 6000,
+      "price_php_max": 13000,
+      "price_basis": "per roll (6,000 / 8,000 / 11,000 / 13,000); roll length not stated",
+      "seller": "Solar Mall PH (solarmallph.com.ph)",
+      "source_url": "https://solarmallph.com.ph/",
+      "date_seen": "2026-12-23",
+      "notes": "Solar Mall PH price sheet, page says updated 2026-06-21. Sheet has no brand/model column."
+    },
+    {
+      "group": "ac_side",
+      "item": "PVC slotted wiring duct with cover",
+      "brand": null,
+      "model": null,
+      "key_specs": {},
+      "unit": "piece",
+      "price_php_min": 1120,
+      "price_php_max": 1120,
+      "price_basis": "per listing (size/length not captured)",
+      "seller": "LakaSolar Philippines (lakasolar.ph)",
+      "source_url": "https://lakasolar.ph/shop/product/pvc-slotted-wiring-duct-with-cover",
+      "date_seen": "2026-12-23",
+      "notes": ""
+    },
+    {
+      "group": "ac_side",
+      "item": "PVC rigid electrical conduit 1/2 in x 3 m",
+      "brand": null,
+      "model": null,
+      "key_specs": {
+        "diameter_in": 0.5,
+        "length_m": 3
+      },
+      "unit": "piece",
+      "price_php_min": 45,
+      "price_php_max": 60,
+      "price_basis": "per 3 m length, general construction price guide",
+      "seller": "constructioncost.ph price guide",
+      "source_url": "https://constructioncost.ph/blog/construction-material-prices-philippines",
+      "date_seen": "2026-12-23",
+      "notes": "WEAK: seen in search-result snippet only; marketplace conduit listings were unusable (bundle prices, no sizes)."
+    },
+    {
+      "group": "earthing",
+      "item": "Ground rod, galvanized, 5/8 in x 10 ft",
+      "brand": null,
+      "model": null,
+      "key_specs": {
+        "diameter_in": 0.625,
+        "length_m": 3.05,
+        "material": "galvanized steel"
+      },
+      "unit": "piece",
+      "price_php_min": 600,
+      "price_php_max": 600,
+      "price_basis": "per piece",
+      "seller": "Kiks Hardware (kikshardware.ph)",
+      "source_url": "https://www.kikshardware.ph/product/ground-rod-for-sale-philippines/",
+      "date_seen": "2026-12-23",
+      "notes": "Undated page (reviews from 2019, footer 2026). 4 ft is 350, 5 ft is 450. Rule of thumb: at least 1 ground rod (commonly 2) per system; add rods until earth resistance is <= 25 ohm."
+    },
+    {
+      "group": "earthing",
+      "item": "Ground rod clamp 5/8 in, galvanized",
+      "brand": null,
+      "model": null,
+      "key_specs": {
+        "diameter_in": 0.625
+      },
+      "unit": "piece",
+      "price_php_min": 180,
+      "price_php_max": 180,
+      "price_basis": "per piece",
+      "seller": "Kiks Hardware (kikshardware.ph)",
+      "source_url": "https://www.kikshardware.ph/product/ground-rod-for-sale-philippines/",
+      "date_seen": "2026-12-23",
+      "notes": "1 per rod."
+    },
+    {
+      "group": "earthing",
+      "item": "Grounding rod 4 ft",
+      "brand": null,
+      "model": null,
+      "key_specs": {
+        "length_m": 1.2
+      },
+      "unit": "piece",
+      "price_php_min": 500,
+      "price_php_max": 500,
+      "price_basis": "per piece",
+      "seller": "Solar Mall PH (solarmallph.com.ph)",
+      "source_url": "https://solarmallph.com.ph/",
+      "date_seen": "2026-12-23",
+      "notes": "Solar Mall PH price sheet, page says updated 2026-06-21. Sheet has no brand/model column."
+    },
+    {
+      "group": "earthing",
+      "item": "Copper ground rod 5/8 in x 10 ft",
+      "brand": "Electroline",
+      "model": null,
+      "key_specs": {
+        "diameter_in": 0.625,
+        "length_m": 3.05,
+        "material": "copper (clad)"
+      },
+      "unit": "piece",
+      "price_php_min": 728,
+      "price_php_max": 728,
+      "price_basis": "per piece",
+      "seller": "BuildWell Depot (buildwelldepot.com)",
+      "source_url": "https://buildwelldepot.com/products/ground-rod-copper-electroline",
+      "date_seen": "2026-12-23",
+      "notes": "Seen in search-result snippet only (site rate-limited direct fetch)."
+    },
+    {
+      "group": "earthing",
+      "item": "Copper-bonded ground rod",
+      "brand": "XINJIA",
+      "model": null,
+      "key_specs": {
+        "material": "copper-bonded steel"
+      },
+      "unit": "piece",
+      "price_php_min": 560,
+      "price_php_max": 572,
+      "price_basis": "per piece, Lazada (size not in title)",
+      "seller": "Lazada - XINJIA",
+      "source_url": "https://ph.biggo.com/s/copper%20ground%20rod/",
+      "date_seen": "2026-12-23",
+      "notes": "Marketplace listing price seen via BigGo PH aggregator (Dec 2026 snapshot). Marketplace prices are volatile and many listings are drop-ship relists with inflated prices; verify on the listing."
+    },
+    {
+      "group": "earthing",
+      "item": "Copper-clad ground rod 5/8 in x 2.4 m",
+      "brand": null,
+      "model": null,
+      "key_specs": {
+        "diameter_in": 0.625,
+        "length_m": 2.4
+      },
+      "unit": "piece",
+      "price_php_min": 850,
+      "price_php_max": 850,
+      "price_basis": "budget estimate per piece",
+      "seller": "Engineering estimate (filipinoengineer.com BOM, 2026-04-20), not a shop listing",
+      "source_url": "https://filipinoengineer.com/blog/2026/04/bill-of-materials-and-installed-cost-estimate-5-5-kwp-rooftop-solar-pv-system.html",
+      "date_seen": "2026-12-23",
+      "notes": "Estimate used 2 rods."
+    },
+    {
+      "group": "earthing",
+      "item": "Bare copper conductor 10 mm2",
+      "brand": null,
+      "model": null,
+      "key_specs": {
+        "size_mm2": 10
+      },
+      "unit": "metre",
+      "price_php_min": 120,
+      "price_php_max": 120,
+      "price_basis": "budget estimate per metre",
+      "seller": "Engineering estimate (filipinoengineer.com BOM, 2026-04-20), not a shop listing",
+      "source_url": "https://filipinoengineer.com/blog/2026/04/bill-of-materials-and-installed-cost-estimate-5-5-kwp-rooftop-solar-pv-system.html",
+      "date_seen": "2026-12-23",
+      "notes": "WEAK: only an engineering estimate; no PH store per-metre listing for bare copper found (marketplace results were unusable). Estimate used 15 m."
+    },
+    {
+      "group": "earthing",
+      "item": "Lightning protection (air terminal, down conductor, lightning arrester)",
+      "brand": null,
+      "model": null,
+      "key_specs": {},
+      "unit": "set",
+      "price_php_min": null,
+      "price_php_max": null,
+      "price_basis": null,
+      "seller": null,
+      "source_url": null,
+      "date_seen": "2026-12-23",
+      "notes": "NOT FOUND: no Philippine price for external lightning-protection components was found. SPDs are listed under dc_side/ac_side."
+    },
+    {
+      "group": "monitoring",
+      "item": "Single-phase smart meter DDSU666 80 A (zero-export / consumption metering)",
+      "brand": "Chint (CHNT)",
+      "model": "DDSU666",
+      "key_specs": {
+        "phases": 1,
+        "rating_a": 80,
+        "comms": "RS485 Modbus"
+      },
+      "unit": "piece",
+      "price_php_min": 4248,
+      "price_php_max": 4720,
+      "price_basis": "per piece, variant price, Shopee",
+      "seller": "Shopee - fjc851501.ph",
+      "source_url": "https://ph.biggo.com/s/deye%20smart%20meter/",
+      "date_seen": "2026-12-23",
+      "notes": "Marketplace listing price seen via BigGo PH aggregator (Dec 2026 snapshot). Marketplace prices are volatile and many listings are drop-ship relists with inflated prices; verify on the listing. WEAK: looks like a drop-ship listing; overseas wholesale reference is far lower. Compatible with Deye/Growatt/Huawei; 1 per system for zero-export or consumption monitoring."
+    },
+    {
+      "group": "monitoring",
+      "item": "Three-phase smart meter DTSU666 80 A",
+      "brand": "Chint (CHNT)",
+      "model": "DTSU666",
+      "key_specs": {
+        "phases": 3,
+        "rating_a": 80,
+        "comms": "RS485 Modbus"
+      },
+      "unit": "piece",
+      "price_php_min": 8779,
+      "price_php_max": 12153,
+      "price_basis": "per piece, two Shopee listings",
+      "seller": "Shopee sellers",
+      "source_url": "https://ph.biggo.com/s/deye%20smart%20meter/",
+      "date_seen": "2026-12-23",
+      "notes": "Marketplace listing price seen via BigGo PH aggregator (Dec 2026 snapshot). Marketplace prices are volatile and many listings are drop-ship relists with inflated prices; verify on the listing. WEAK: drop-ship style listings."
+    },
+    {
+      "group": "monitoring",
+      "item": "Inverter WiFi data stick / logger (generic, IP65)",
+      "brand": null,
+      "model": "USR-S100-WA12 and similar",
+      "key_specs": {
+        "ip": "IP65"
+      },
+      "unit": "piece",
+      "price_php_min": 1761,
+      "price_php_max": 2081,
+      "price_basis": "per piece, range across Shopee sellers",
+      "seller": "Shopee sellers (several)",
+      "source_url": "https://ph.biggo.com/s/wifi%20data%20logger%20inverter/",
+      "date_seen": "2026-12-23",
+      "notes": "Marketplace listing price seen via BigGo PH aggregator (Dec 2026 snapshot). Marketplace prices are volatile and many listings are drop-ship relists with inflated prices; verify on the listing. Brand compatibility not stated. Many inverters ship with a dongle included."
+    },
+    {
+      "group": "monitoring",
+      "item": "WiFi data logger / monitoring dongle",
+      "brand": "Growatt",
+      "model": null,
+      "key_specs": {},
+      "unit": "piece",
+      "price_php_min": 2500,
+      "price_php_max": 2500,
+      "price_basis": "budget estimate per piece",
+      "seller": "Engineering estimate (filipinoengineer.com BOM, 2026-04-20), not a shop listing",
+      "source_url": "https://filipinoengineer.com/blog/2026/04/bill-of-materials-and-installed-cost-estimate-5-5-kwp-rooftop-solar-pv-system.html",
+      "date_seen": "2026-12-23",
+      "notes": "The same estimate notes the Growatt MIN inverter already includes WiFi."
+    },
+    {
+      "group": "monitoring",
+      "item": "Deye / Solis / Huawei branded WiFi dongle",
+      "brand": null,
+      "model": null,
+      "key_specs": {},
+      "unit": "piece",
+      "price_php_min": null,
+      "price_php_max": null,
+      "price_basis": null,
+      "seller": null,
+      "source_url": null,
+      "date_seen": "2026-12-23",
+      "notes": "NOT FOUND: no credible PH listing price. One Shopee listing for a Deye LSE-3 LAN stick showed 34,239, which looks erroneous and was not used."
+    },
+    {
+      "group": "monitoring",
+      "item": "AC energy submeter (optional)",
+      "brand": null,
+      "model": null,
+      "key_specs": {},
+      "unit": "piece",
+      "price_php_min": 1800,
+      "price_php_max": 1800,
+      "price_basis": "budget estimate per piece",
+      "seller": "Engineering estimate (filipinoengineer.com BOM, 2026-04-20), not a shop listing",
+      "source_url": "https://filipinoengineer.com/blog/2026/04/bill-of-materials-and-installed-cost-estimate-5-5-kwp-rooftop-solar-pv-system.html",
+      "date_seen": "2026-12-23",
+      "notes": ""
+    },
+    {
+      "group": "monitoring",
+      "item": "Power socket energy meter",
+      "brand": "UNI-T",
+      "model": "UT230B",
+      "key_specs": {},
+      "unit": "piece",
+      "price_php_min": 2499,
+      "price_php_max": 2499,
+      "price_basis": "per piece",
+      "seller": "LakaSolar Philippines (lakasolar.ph)",
+      "source_url": "https://lakasolar.ph/shop/product/uni-t-ut230b-power-socket-energy-meter",
+      "date_seen": "2026-12-23",
+      "notes": "Plug-in appliance load meter, useful for load audits."
+    },
+    {
+      "group": "monitoring",
+      "item": "Deye-branded smart meter / CT kit",
+      "brand": "Deye",
+      "model": null,
+      "key_specs": {},
+      "unit": "piece",
+      "price_php_min": null,
+      "price_php_max": null,
+      "price_basis": null,
+      "seller": null,
+      "source_url": null,
+      "date_seen": "2026-12-23",
+      "notes": "NOT FOUND as a clean PH listing. Deye hybrids normally ship with a CT clamp; Chint DDSU666/DTSU666 or Eastron SDM230 are the compatible external meters."
+    }
+  ],
+  "costs": [
+    {
+      "name": "Packaged installed price, 2 kWp grid-tied",
+      "applies_to": "grid-tied",
+      "amount_php_min": 120000,
+      "amount_php_max": 160000,
+      "unit": "per system",
+      "source_url": "https://solarph.pro/blog/solar-panel-installation-philippines",
+      "date_seen": "2026-12-23",
+      "notes": "SolarPros PH guide updated 2026-12-02. Excludes permit fees, net-metering processing, CFEI and REC meter works."
+    },
+    {
+      "name": "Packaged installed price, 2 kWp hybrid with battery",
+      "applies_to": "hybrid",
+      "amount_php_min": 195000,
+      "amount_php_max": 285000,
+      "unit": "per system",
+      "source_url": "https://solarph.pro/blog/solar-panel-installation-philippines",
+      "date_seen": "2026-12-23",
+      "notes": "SolarPros PH guide updated 2026-12-02. Excludes permit fees, net-metering processing, CFEI and REC meter works. Battery sizes in the companion article: 3 kW + 5 kWh, 5 kW + 10 kWh, 10 kW + 15 kWh."
+    },
+    {
+      "name": "Packaged installed price, 3 kWp grid-tied",
+      "applies_to": "grid-tied",
+      "amount_php_min": 180000,
+      "amount_php_max": 240000,
+      "unit": "per system",
+      "source_url": "https://solarph.pro/blog/solar-panel-installation-philippines",
+      "date_seen": "2026-12-23",
+      "notes": "SolarPros PH guide updated 2026-12-02. Excludes permit fees, net-metering processing, CFEI and REC meter works."
+    },
+    {
+      "name": "Packaged installed price, 3 kWp hybrid with battery",
+      "applies_to": "hybrid",
+      "amount_php_min": 260000,
+      "amount_php_max": 370000,
+      "unit": "per system",
+      "source_url": "https://solarph.pro/blog/solar-panel-installation-philippines",
+      "date_seen": "2026-12-23",
+      "notes": "SolarPros PH guide updated 2026-12-02. Excludes permit fees, net-metering processing, CFEI and REC meter works. Battery sizes in the companion article: 3 kW + 5 kWh, 5 kW + 10 kWh, 10 kW + 15 kWh."
+    },
+    {
+      "name": "Packaged installed price, 5 kWp grid-tied",
+      "applies_to": "grid-tied",
+      "amount_php_min": 260000,
+      "amount_php_max": 350000,
+      "unit": "per system",
+      "source_url": "https://solarph.pro/blog/solar-panel-installation-philippines",
+      "date_seen": "2026-12-23",
+      "notes": "SolarPros PH guide updated 2026-12-02. Excludes permit fees, net-metering processing, CFEI and REC meter works."
+    },
+    {
+      "name": "Packaged installed price, 5 kWp hybrid with battery",
+      "applies_to": "hybrid",
+      "amount_php_min": 410000,
+      "amount_php_max": 600000,
+      "unit": "per system",
+      "source_url": "https://solarph.pro/blog/solar-panel-installation-philippines",
+      "date_seen": "2026-12-23",
+      "notes": "SolarPros PH guide updated 2026-12-02. Excludes permit fees, net-metering processing, CFEI and REC meter works. Battery sizes in the companion article: 3 kW + 5 kWh, 5 kW + 10 kWh, 10 kW + 15 kWh."
+    },
+    {
+      "name": "Packaged installed price, 8 kWp grid-tied",
+      "applies_to": "grid-tied",
+      "amount_php_min": 400000,
+      "amount_php_max": 560000,
+      "unit": "per system",
+      "source_url": "https://solarph.pro/blog/solar-panel-installation-philippines",
+      "date_seen": "2026-12-23",
+      "notes": "SolarPros PH guide updated 2026-12-02. Excludes permit fees, net-metering processing, CFEI and REC meter works."
+    },
+    {
+      "name": "Packaged installed price, 8 kWp hybrid with battery",
+      "applies_to": "hybrid",
+      "amount_php_min": 610000,
+      "amount_php_max": 910000,
+      "unit": "per system",
+      "source_url": "https://solarph.pro/blog/solar-panel-installation-philippines",
+      "date_seen": "2026-12-23",
+      "notes": "SolarPros PH guide updated 2026-12-02. Excludes permit fees, net-metering processing, CFEI and REC meter works. Battery sizes in the companion article: 3 kW + 5 kWh, 5 kW + 10 kWh, 10 kW + 15 kWh."
+    },
+    {
+      "name": "Packaged installed price, 10 kWp grid-tied",
+      "applies_to": "grid-tied",
+      "amount_php_min": 480000,
+      "amount_php_max": 650000,
+      "unit": "per system",
+      "source_url": "https://solarph.pro/blog/solar-panel-installation-philippines",
+      "date_seen": "2026-12-23",
+      "notes": "SolarPros PH guide updated 2026-12-02. Excludes permit fees, net-metering processing, CFEI and REC meter works."
+    },
+    {
+      "name": "Packaged installed price, 10 kWp hybrid with battery",
+      "applies_to": "hybrid",
+      "amount_php_min": 700000,
+      "amount_php_max": 1030000,
+      "unit": "per system",
+      "source_url": "https://solarph.pro/blog/solar-panel-installation-philippines",
+      "date_seen": "2026-12-23",
+      "notes": "SolarPros PH guide updated 2026-12-02. Excludes permit fees, net-metering processing, CFEI and REC meter works. Battery sizes in the companion article: 3 kW + 5 kWh, 5 kW + 10 kWh, 10 kW + 15 kWh."
+    },
+    {
+      "name": "Installed cost per watt, grid-tied (SolarPros PH)",
+      "applies_to": "grid-tied, 3-20 kW",
+      "amount_php_min": 45,
+      "amount_php_max": 80,
+      "unit": "per watt",
+      "source_url": "https://solarph.pro/blog/solar-panel-cost-philippines",
+      "date_seen": "2026-12-23",
+      "notes": "3 kW 60-80/W; 5 kW 52-70/W; 10 kW 48-65/W; 20 kW 45-60/W. Updated 2026-12-02."
+    },
+    {
+      "name": "Installed cost per kW, grid-tied (LakaSolar)",
+      "applies_to": "grid-tied, 3-15 kW",
+      "amount_php_min": 55000,
+      "amount_php_max": 75000,
+      "unit": "per kW",
+      "source_url": "https://lakasolar.ph/news/solar-installation-cost-philippines-2026",
+      "date_seen": "2026-12-23",
+      "notes": "Article dated 2026-02-19: 3 kW 165-225k; 5 kW 275-375k; 8 kW 440-600k; 10 kW 550-750k; 15 kW 825k-1.125M. Says 2024 was 80-90/W."
+    },
+    {
+      "name": "Installed cost per kW, grid-tied market listings (Pinas.Solar)",
+      "applies_to": "grid-tied, 6-15.5 kW",
+      "amount_php_min": 33500,
+      "amount_php_max": 38000,
+      "unit": "per kW",
+      "source_url": "https://www.pinas.solar/solar-guides/solar-panel-price-philippines/",
+      "date_seen": "2026-12-23",
+      "notes": "Updated Oct 2026. Listed packages: 6 kW 207,888; 8 kW 303,888; 15.5 kW 520,000. Its size table gives 3 kWp 153,855-261,300; 5 kWp 197,250-335,000; 8 kWp 296,664-503,840; 10 kWp 355,050-603,000 (37-50/W). Page is internally inconsistent (its FAQ says 55-75k/kW)."
+    },
+    {
+      "name": "Installed price ranges, grid-tied (Balayku)",
+      "applies_to": "grid-tied, 3-10 kWp",
+      "amount_php_min": 150000,
+      "amount_php_max": 550000,
+      "unit": "per system",
+      "source_url": "https://balayku.com/blog/real-cost-of-going-solar-philippines",
+      "date_seen": "2026-12-23",
+      "notes": "Dated 2026-12-12: 3 kWp 150-240k; 5 kWp 205-300k; 6 kWp 235-360k; 8 kWp 290-420k; 10 kWp 345-550k."
+    },
+    {
+      "name": "Installed cost per kW, grid-tied (Groundwork PH)",
+      "applies_to": "grid-tied",
+      "amount_php_min": 45000,
+      "amount_php_max": 60000,
+      "unit": "per kW",
+      "source_url": "https://groundwork-ph.pages.dev/guides/solar-cost-philippines",
+      "date_seen": "2026-12-23",
+      "notes": "WEAK: page says updated June 2026 but cites no sources. 3 kW 150-250k; 5 kW 250-400k; 10 kW 450-700k."
+    },
+    {
+      "name": "Installed package with installation, 18-24 kW grid-tied (Northlight via Solar Leyte)",
+      "applies_to": "grid-tied, 18.3-23.79 kW",
+      "amount_php_min": 554999,
+      "amount_php_max": 700999,
+      "unit": "per system",
+      "source_url": "https://solarleyte.com/posts/20kw-solar-system-price-philippines",
+      "date_seen": "2026-12-23",
+      "notes": "About 29-30/W as of 2026-10-27; shows scale economies at larger sizes. Parts-only build-up for 19.8 kWp was 471,465-536,265."
+    },
+    {
+      "name": "Solaric grid-tied starting prices",
+      "applies_to": "grid-tied, 1.6-5.6 kWp",
+      "amount_php_min": 108000,
+      "amount_php_max": 270000,
+      "unit": "per system",
+      "source_url": "https://solaric.com.ph/solar-panel-installation-cost/",
+      "date_seen": "2026-12-23",
+      "notes": "'Starts at' prices: 1.6 kWp 108,000; 3.2 kWp 183,000; 5.6 kWp 270,000. Undated page (site footer 2026)."
+    },
+    {
+      "name": "Real quote, 7.56 kWp grid-tied (VAT-inclusive)",
+      "applies_to": "grid-tied",
+      "amount_php_min": 368122,
+      "amount_php_max": 368122,
+      "unit": "per system",
+      "source_url": "https://solarph.pro/blog/solar-panel-cost-philippines",
+      "date_seen": "2026-12-23",
+      "notes": "August 2026 quote from an unnamed Metro Manila installer for a Calabarzon home: 328,680 ex-VAT, 48.7/W with VAT. Net-metering costs excluded."
+    },
+    {
+      "name": "Real quote, 7.56 kWp hybrid with 14 kWh battery (VAT-inclusive)",
+      "applies_to": "hybrid",
+      "amount_php_min": 710304,
+      "amount_php_max": 710304,
+      "unit": "per system",
+      "source_url": "https://solarph.pro/blog/solar-panel-cost-philippines",
+      "date_seen": "2026-12-23",
+      "notes": "August 2026: 634,200 ex-VAT, 94.0/W with VAT. Battery + 10 kW hybrid inverter upgrade added 305,520 ex-VAT."
+    },
+    {
+      "name": "Installed cost per kW, hybrid with battery (Pinas.Solar)",
+      "applies_to": "hybrid, 5 kWp and up",
+      "amount_php_min": 43000,
+      "amount_php_max": 70000,
+      "unit": "per kW",
+      "source_url": "https://www.pinas.solar/solar-guides/solar-panel-price-philippines/",
+      "date_seen": "2026-12-23",
+      "notes": "Median 48,257/kW; sub-4 kWp 48-59k/kW; premium German-brand 65-88k/kW. Examples: 5.12 kW + 16 kWh 358,378; 6.2 kW + 10.24 kWh 289,000; 8.68 kW + 16 kWh 405,000-476,300; 10.16 kW + 15 kWh 561,000."
+    },
+    {
+      "name": "5 kW hybrid system, installed (Unbox PH)",
+      "applies_to": "hybrid, 5 kW",
+      "amount_php_min": 300000,
+      "amount_php_max": 350000,
+      "unit": "per system",
+      "source_url": "https://unbox.ph/gadget/solar-grid-guide-philippines-2026/",
+      "date_seen": "2026-12-23",
+      "notes": "Article dated 2026-03-31; includes labour and materials; battery size not stated. Crew of 3-4 for 2-3 days."
+    },
+    {
+      "name": "20 kW hybrid packages with ~32 kWh battery",
+      "applies_to": "hybrid, 20 kW",
+      "amount_php_min": 1019999,
+      "amount_php_max": 1220000,
+      "unit": "per system",
+      "source_url": "https://solarleyte.com/posts/20kw-solar-system-price-philippines",
+      "date_seen": "2026-12-23",
+      "notes": "Northlight 20.74 kW + 32.2 kWh 1,019,999; Luminar PRO 1,220,000 before VAT (as of 2026-10-27)."
+    },
+    {
+      "name": "Installed cost per kW, hybrid (Groundwork PH)",
+      "applies_to": "hybrid",
+      "amount_php_min": 70000,
+      "amount_php_max": 100000,
+      "unit": "per kW",
+      "source_url": "https://groundwork-ph.pages.dev/guides/solar-cost-philippines",
+      "date_seen": "2026-12-23",
+      "notes": "WEAK: unsourced guide."
+    },
+    {
+      "name": "Installed cost per kW, off-grid",
+      "applies_to": "off-grid",
+      "amount_php_min": 100000,
+      "amount_php_max": 150000,
+      "unit": "per kW",
+      "source_url": "https://groundwork-ph.pages.dev/guides/solar-cost-philippines",
+      "date_seen": "2026-12-23",
+      "notes": "WEAK: unsourced guide. Pinas.Solar gives a single off-grid figure of 115,000/kW (https://www.pinas.solar/solar-guides/solar-panel-price-philippines/). No installer price list for off-grid packages was found."
+    },
+    {
+      "name": "Battery add-on cost per kWh (installed)",
+      "applies_to": "hybrid / off-grid",
+      "amount_php_min": 15000,
+      "amount_php_max": 25000,
+      "unit": "per kWh",
+      "source_url": "https://solarph.pro/blog/solar-panel-cost-philippines",
+      "date_seen": "2026-12-23",
+      "notes": "Pinas.Solar reports much lower add-on pricing of 7,300-7,500/kWh for large LFP packs; filipinoengineer.com assumes 8,000/kWh at replacement."
+    },
+    {
+      "name": "Installation labour per watt",
+      "applies_to": "all system types",
+      "amount_php_min": 6,
+      "amount_php_max": 12,
+      "unit": "per watt",
+      "source_url": "https://solarph.pro/blog/solar-panel-cost-philippines",
+      "date_seen": "2026-12-23",
+      "notes": "About 30,000-60,000 for 5 kW. Usually bundled into the package price."
+    },
+    {
+      "name": "Installation crew day rate",
+      "applies_to": "all system types",
+      "amount_php_min": 2500,
+      "amount_php_max": 2500,
+      "unit": "per worker-day",
+      "source_url": "https://filipinoengineer.com/blog/2026/04/bill-of-materials-and-installed-cost-estimate-5-5-kwp-rooftop-solar-pv-system.html",
+      "date_seen": "2026-12-23",
+      "notes": "Engineering estimate: 4 workers x 2 days = 20,000 for 5.5 kWp. Plus site survey/design 5,000 and commissioning 5,000."
+    },
+    {
+      "name": "Labour and installation, illustrative 6 kWp",
+      "applies_to": "grid-tied",
+      "amount_php_min": 45000,
+      "amount_php_max": 45000,
+      "unit": "per system",
+      "source_url": "https://balayku.com/blog/real-cost-of-going-solar-philippines",
+      "date_seen": "2026-12-23",
+      "notes": "Illustrative calculator figure, not a quote."
+    },
+    {
+      "name": "PEE design, signed and sealed plans",
+      "applies_to": "grid-tied vs hybrid",
+      "amount_php_min": 15000,
+      "amount_php_max": 25000,
+      "unit": "per system",
+      "source_url": "https://filipinoengineer.com/blog/2026/11/what-the-nameplate-does-not-tell-you-real-output-hidden-approval-costs-and-hybrid-vs-grid-connected-residential-solar-in-the-philippines.html",
+      "date_seen": "2026-12-23",
+      "notes": "15,000 grid-connected; 25,000 hybrid. Budgetary planning values (article dated 2026-11-21). An earlier BOM used 12,000 for PEE supervision and plans."
+    },
+    {
+      "name": "Mounting hardware cost per watt",
+      "applies_to": "all system types",
+      "amount_php_min": 2.5,
+      "amount_php_max": 3.7,
+      "unit": "per watt",
+      "source_url": "https://solarph.pro/blog/solar-panel-cost-philippines",
+      "date_seen": "2026-12-23",
+      "notes": "Guide-level estimate; 20,000-40,000 for 5 kW."
+    },
+    {
+      "name": "Meralco net-metering application, Distribution Impact Study, testing and commissioning",
+      "applies_to": "net metering, Meralco",
+      "amount_php_min": 0,
+      "amount_php_max": 0,
+      "unit": "per application",
+      "source_url": "https://www.ecoflow.com/ph/blog/meralco-net-metering",
+      "date_seen": "2026-12-23",
+      "notes": "EcoFlow PH summary of Meralco's process: no charge for application, DIS, testing or commissioning. CONFLICT: LakaSolar says 'Meralco net metering application fee 5,000-8,000'; a homelab wiki says 'interconnection fee 7,000-12,000'; an April 2026 engineering BOM budgets 15,000 as 'ERC net metering application fee'. The higher figures probably bundle installer facilitation. Meralco's own page was not read directly."
+    },
+    {
+      "name": "Bi-directional meter replacement (cap)",
+      "applies_to": "net metering, all on-grid DUs",
+      "amount_php_min": 0,
+      "amount_php_max": 3000,
+      "unit": "per meter",
+      "source_url": "https://www.dailyguardian.com.ph/blog/erc-caps-net-metering-meter-costs-streamlines-applications",
+      "date_seen": "2026-12-23",
+      "notes": "ERC advisory dated 2025-09-22 caps bi-directional meter replacement cost at 3,000; DU testing and commissioning must be free; notarization not mandatory."
+    },
+    {
+      "name": "ERC Certificate of Compliance (COC) application fee",
+      "applies_to": "net metering",
+      "amount_php_min": 1500,
+      "amount_php_max": 1500,
+      "unit": "per application",
+      "source_url": "https://www.ecoflow.com/ph/blog/meralco-net-metering",
+      "date_seen": "2026-12-23",
+      "notes": "Payable after ERC issues a statement of account; also cited at 1,500 by SurgePV (https://www.surgepv.com/solar-compliance/philippines/guides/cfei-guide)."
+    },
+    {
+      "name": "REC meter",
+      "applies_to": "net metering",
+      "amount_php_min": null,
+      "amount_php_max": null,
+      "unit": "per meter",
+      "source_url": "https://www.dailyguardian.com.ph/blog/erc-caps-net-metering-meter-costs-streamlines-applications",
+      "date_seen": "2026-12-23",
+      "notes": "No price found. Under the 2025 Amended Net-Metering Rules the consumer may waive the REC meter (Meralco asks for a notarized affidavit and waiver if declined)."
+    },
+    {
+      "name": "Net-metering processing fee, other distribution utilities (VECO, Davao Light, co-ops)",
+      "applies_to": "net metering, non-Meralco",
+      "amount_php_min": 500,
+      "amount_php_max": 2000,
+      "unit": "per application",
+      "source_url": "https://www.pinas.solar/solar-guides/solar-permit-requirements-philippines/",
+      "date_seen": "2026-12-23",
+      "notes": "Nominal fee at some utilities. A homelab wiki notes some rural co-ops charge 'processing' fees of 10,000-20,000 with no regulatory basis (https://homelab-wiki.pages.dev/guides/solar-home-guide/09-net-metering/). No official fee schedule for VECO/Davao Light/co-ops was found."
+    },
+    {
+      "name": "Net-metering timeline and steps",
+      "applies_to": "net metering",
+      "amount_php_min": null,
+      "amount_php_max": null,
+      "unit": "timeline",
+      "source_url": "https://solarph.pro/blog/solar-panel-installation-philippines",
+      "date_seen": "2026-12-23",
+      "notes": "Not a cost. Site survey to active net meter 2-6 months; Meralco meter installation typically 3-6 months after install. Older ERC rules set 20 days DU processing from letter of interest; ERC proposed cutting interconnection to 10 working days in July 2026 (not confirmed final). Steps: (1) application form + documents to DU, (2) DU technical evaluation / DIS, (3) LGU electrical permit, installation, inspection, CFEI, (4) sign net-metering agreement and pay assessed charges, (5) DU meter install, testing and commissioning, (6) DU transmits to ERC for COC. Credits start from successful commissioning. System limit 100 kW."
+    },
+    {
+      "name": "LGU electrical permit",
+      "applies_to": "permits",
+      "amount_php_min": 2000,
+      "amount_php_max": 8000,
+      "unit": "per permit",
+      "source_url": "https://www.pinas.solar/solar-guides/solar-permit-requirements-philippines/",
+      "date_seen": "2026-12-23",
+      "notes": "Varies by LGU, usually based on declared project cost. Other figures seen: 1,000-5,000 (homelab wiki), 7,500 (engineering BOM). Requires PEE-signed electrical plan. Target processing 3 working days under JMC No. 001 s.2026 per SurgePV."
+    },
+    {
+      "name": "Certificate of Final Electrical Inspection (CFEI)",
+      "applies_to": "permits",
+      "amount_php_min": 3000,
+      "amount_php_max": 3000,
+      "unit": "per certificate",
+      "source_url": "https://filipinoengineer.com/blog/2026/04/bill-of-materials-and-installed-cost-estimate-5-5-kwp-rooftop-solar-pv-system.html",
+      "date_seen": "2026-12-23",
+      "notes": "Engineering estimate only. Target processing 7 working days under JMC No. 001 s.2026. No official LGU fee schedule found."
+    },
+    {
+      "name": "LGU permit + CFEI inspection fees combined",
+      "applies_to": "permits, grid-tied vs hybrid",
+      "amount_php_min": 6000,
+      "amount_php_max": 8000,
+      "unit": "per system",
+      "source_url": "https://filipinoengineer.com/blog/2026/11/what-the-nameplate-does-not-tell-you-real-output-hidden-approval-costs-and-hybrid-vs-grid-connected-residential-solar-in-the-philippines.html",
+      "date_seen": "2026-12-23",
+      "notes": "Budgetary: 6,000 grid-connected, 8,000 hybrid (5.5 kWp example)."
+    },
+    {
+      "name": "Building permit (where LGU requires one)",
+      "applies_to": "permits",
+      "amount_php_min": null,
+      "amount_php_max": null,
+      "unit": "per permit",
+      "source_url": null,
+      "date_seen": "2026-12-23",
+      "notes": "NOT VERIFIED: a search snippet mentioned 3,000-10,000 but the source page was not opened, so no figure is recorded. Many LGUs require only the electrical permit for residential rooftop."
+    },
+    {
+      "name": "Total soft costs (design, permits, service-entrance allowance, meter, COC)",
+      "applies_to": "grid-tied vs hybrid, 5.5 kWp",
+      "amount_php_min": 39000,
+      "amount_php_max": 51000,
+      "unit": "per system",
+      "source_url": "https://filipinoengineer.com/blog/2026/11/what-the-nameplate-does-not-tell-you-real-output-hidden-approval-costs-and-hybrid-vs-grid-connected-residential-solar-in-the-philippines.html",
+      "date_seen": "2026-12-23",
+      "notes": "39,000 grid-connected (15.8% of advertised price), 51,000 hybrid. Includes a 12,000 service-entrance/main breaker/grounding upgrade allowance."
+    },
+    {
+      "name": "Service entrance upgrade",
+      "applies_to": "net metering prerequisites",
+      "amount_php_min": 8000,
+      "amount_php_max": 20000,
+      "unit": "per system",
+      "source_url": "https://homelab-wiki.pages.dev/guides/solar-home-guide/09-net-metering/",
+      "date_seen": "2026-12-23",
+      "notes": "Higher for older homes. Engineering BOM budgets 12,000. LakaSolar: electrical panel upgrade 10,000-25,000; roof reinforcement 15,000-30,000."
+    },
+    {
+      "name": "Permits and net metering, illustrative 6 kWp",
+      "applies_to": "grid-tied",
+      "amount_php_min": 12000,
+      "amount_php_max": 12000,
+      "unit": "per system",
+      "source_url": "https://balayku.com/blog/real-cost-of-going-solar-philippines",
+      "date_seen": "2026-12-23",
+      "notes": "Illustrative calculator figure."
+    },
+    {
+      "name": "Documentation, filing and facilitation fee (installer)",
+      "applies_to": "net metering",
+      "amount_php_min": 5000,
+      "amount_php_max": 5000,
+      "unit": "per system",
+      "source_url": "https://filipinoengineer.com/blog/2026/04/bill-of-materials-and-installed-cost-estimate-5-5-kwp-rooftop-solar-pv-system.html",
+      "date_seen": "2026-12-23",
+      "notes": "Engineering estimate."
+    },
+    {
+      "name": "Annual maintenance contract (cleaning + inspection)",
+      "applies_to": "maintenance",
+      "amount_php_min": 3000,
+      "amount_php_max": 6000,
+      "unit": "per year",
+      "source_url": "https://lakasolar.ph/news/solar-installation-cost-philippines-2026",
+      "date_seen": "2026-12-23",
+      "notes": "Balayku assumes 3,000/yr for 6 kWp; filipinoengineer.com assumes 3,000/yr grid-tied and 5,000/yr hybrid. No per-visit or per-panel PH cleaning price found."
+    },
+    {
+      "name": "Inverter replacement, around year 12",
+      "applies_to": "maintenance",
+      "amount_php_min": 50000,
+      "amount_php_max": 70000,
+      "unit": "per replacement",
+      "source_url": "https://filipinoengineer.com/blog/2026/11/what-the-nameplate-does-not-tell-you-real-output-hidden-approval-costs-and-hybrid-vs-grid-connected-residential-solar-in-the-philippines.html",
+      "date_seen": "2026-12-23",
+      "notes": "50,000 string inverter, 70,000 hybrid (5.5 kWp class). Inverter life 10-15 years per SolarPros PH. Wider unverified ranges (10,000-80,000) appeared in search snippets."
+    },
+    {
+      "name": "Battery replacement, around year 12-15",
+      "applies_to": "maintenance, hybrid/off-grid",
+      "amount_php_min": 8000,
+      "amount_php_max": 8000,
+      "unit": "per kWh",
+      "source_url": "https://filipinoengineer.com/blog/2026/11/what-the-nameplate-does-not-tell-you-real-output-hidden-approval-costs-and-hybrid-vs-grid-connected-residential-solar-in-the-philippines.html",
+      "date_seen": "2026-12-23",
+      "notes": "Assumption of 8,000/kWh (82,000 for ~10 kWh). Battery life 8-15 years."
+    },
+    {
+      "name": "Homeowner insurance rider for solar",
+      "applies_to": "maintenance",
+      "amount_php_min": 2000,
+      "amount_php_max": 4000,
+      "unit": "per year",
+      "source_url": "https://lakasolar.ph/news/solar-installation-cost-philippines-2026",
+      "date_seen": "2026-12-23",
+      "notes": ""
+    }
+  ]
+}

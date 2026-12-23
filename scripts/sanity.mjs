@@ -1,0 +1,10 @@
+import { simulate, loadProfile, runChecks, batteryBank } from '../src/lib/sim.js';
+import { DEFAULT_SETTINGS as s, GENERIC_PANELS as P, GENERIC_INVERTERS as I, GENERIC_BATTERIES as B, GENERIC_APPLIANCES as A } from '../src/lib/defaults.js';
+const loads = [{id:1,applianceId:'app:ref-conv',qty:1,hours:24,start:0},{id:2,applianceId:'app:ac-1hp-win',qty:2,hours:8,start:21},{id:3,applianceId:'app:shower-heater',qty:1,hours:0.3,start:6}];
+const profile = loadProfile(loads, A);
+const run = (systemType, inv, batt, n, extra={}) => { const cfg={systemType,panel:P[2],panelCount:8,inverter:I.find(i=>i.id===inv),inverterCount:1,battery:B.find(b=>b.id===batt),batteryCount:n,profile,settings:s,psh:4.75,...extra}; const r=simulate(cfg); const t=r.totals; const bal = t.load-(t.pvToLoad+t.discharge+t.gridImport+t.unmet); console.log(systemType,inv,'| load',t.load.toFixed(2),'pv',t.pv.toFixed(2),'imp',t.gridImport.toFixed(2),'exp',t.gridExport.toFixed(2),'unmet',t.unmet.toFixed(2),'curt',t.curtailed.toFixed(2),'balance err',bal.toFixed(4),'socs',r.day[0].soc?.toFixed(2),r.day[23].soc?.toFixed(2)); console.log(runChecks({...cfg,perString:4,location:null,month:'avg',loads},r).filter(c=>c.level!=='info').map(c=>'   '+c.level+': '+c.title).join('\n')); };
+run('grid_tied','inverter:generic-gt-3'); run('grid_tied','inverter:generic-gt-3',null,0,{outage:true});
+run('hybrid','inverter:generic-hy-5','battery:generic-lfp-48-100',1); run('hybrid','inverter:generic-hy-5','battery:generic-lfp-48-100',1,{outage:true});
+run('off_grid','inverter:generic-og-3','battery:generic-lfp-12-100',3); run('off_grid','inverter:generic-og-3','battery:generic-gel-12-200',4);
+run('off_grid','inverter:generic-og-1','battery:generic-lfp-48-100',1);
+console.log(batteryBank({battV:48},{voltage:6,ah:225,kwh:1.35,type:'lead_acid'},8));
