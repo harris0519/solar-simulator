@@ -233,7 +233,8 @@ export function simulate({ systemType, panel, panelCount, perString = 1, inverte
 export function runChecks(cfg, sim) {
   const { systemType, panel, panelCount, perString, inverter, inverterCount = 1, battery, batteryCount, settings: s, location, loads, controllerMode, controller, controllerCount = 1 } = cfg;
   const out = [];
-  const add = (level, title, detail) => out.push({ id: `${level}-${out.length}`, level, title, detail });
+  // blocking: the parts cannot work together, so nothing computed from them is meaningful.
+  const add = (level, title, detail, blocking = false) => out.push({ id: `${level}-${out.length}`, level, title, detail, blocking });
   const kw = (v) => `${v.toFixed(v < 10 ? 2 : 1)} kW`;
   const invN = Math.max(1, inverterCount);
 
@@ -267,12 +268,12 @@ export function runChecks(cfg, sim) {
       const vocCold = panel.voc * per * s.coldVocFactor;
       const vmpHot = panel.vmp * per * s.hotVmpFactor;
       const name = controller.type === 'pwm' ? 'PWM' : 'MPPT';
-      if (vocCold > controller.maxPvV) add('critical', 'String voltage too high for the charge controller', `${per} panel(s) in series reach about ${Math.round(vocCold)} V on a cool morning; the controller's limit is ${controller.maxPvV} V. This can destroy it. Use fewer panels per string or a higher-voltage controller.`);
-      else if (bankV && vmpHot < bankV * 1.2) add('critical', 'Panel voltage too low to charge the battery', `The string gives about ${Math.round(vmpHot)} V when hot, but charging a ${Math.round(bankV)} V battery needs at least ${Math.round(bankV * 1.2)} V. Put more panels in series.`);
+      if (vocCold > controller.maxPvV) add('critical', 'String voltage too high for the charge controller', `${per} panel(s) in series reach about ${Math.round(vocCold)} V on a cool morning; the controller's limit is ${controller.maxPvV} V. This can destroy it. Use fewer panels per string or a higher-voltage controller.`, true);
+      else if (bankV && vmpHot < bankV * 1.2) add('critical', 'Panel voltage too low to charge the battery', `The string gives about ${Math.round(vmpHot)} V when hot, but charging a ${Math.round(bankV)} V battery needs at least ${Math.round(bankV * 1.2)} V. Put more panels in series.`, true);
       else if (bankV) add('good', 'String voltage fits the charge controller', `${strings} string(s) of ${per}: about ${Math.round(vmpHot)} to ${Math.round(vocCold)} V, under the controller's ${controller.maxPvV} V limit and above the ${Math.round(bankV)} V battery.`);
       if (bankV) {
         const cls = bankV < 18 ? 12 : bankV < 36 ? 24 : bankV <= 60 ? 48 : Math.round(bankV);
-        if (controller.battVs?.length && !controller.battVs.includes(cls)) add('critical', 'Charge controller does not support this battery voltage', `The battery bank is ${cls} V; this controller works with ${controller.battVs.join(', ')} V.`);
+        if (controller.battVs?.length && !controller.battVs.includes(cls)) add('critical', 'Charge controller does not support this battery voltage', `The battery bank is ${cls} V; this controller works with ${controller.battVs.join(', ')} V.`, true);
         const arrayA = (panel.watts * panelCount * sim.derate) / bankV;
         const limitA = controller.maxChargeA * n;
         if (arrayA > limitA * 1.05) add('warning', 'Array is bigger than the charge controller can pass', `In good sun the array could deliver about ${Math.round(arrayA)} A to the battery, but ${n > 1 ? `${n} controllers pass` : 'the controller passes'} ${limitA} A. The rest is wasted. Add controllers in parallel or pick a larger one.`);
@@ -300,7 +301,7 @@ export function runChecks(cfg, sim) {
       const vocCold = panel.voc * per * s.coldVocFactor;
       const vmpHot = panel.vmp * per * s.hotVmpFactor;
       if (inverter.maxPvV && vocCold > inverter.maxPvV) {
-        add('critical', 'String voltage too high for the inverter', `${per} panels in series reach about ${Math.round(vocCold)} V on a cool morning; the inverter's limit is ${inverter.maxPvV} V. This can destroy the inverter. Use fewer panels per string.`);
+        add('critical', 'String voltage too high for the inverter', `${per} panels in series reach about ${Math.round(vocCold)} V on a cool morning; the inverter's limit is ${inverter.maxPvV} V. This can destroy the inverter. Use fewer panels per string.`, true);
       } else if (inverter.mpptMinV && vmpHot < inverter.mpptMinV) {
         add('warning', 'String voltage too low to start the inverter', `${per} panels in series give about ${Math.round(vmpHot)} V when hot, below the ${inverter.mpptMinV} V the MPPT needs. Put more panels in each string.`);
       } else if (inverter.mpptMaxV && panel.vmp * per > inverter.mpptMaxV) {
@@ -328,9 +329,9 @@ export function runChecks(cfg, sim) {
         ? 'An off-grid system has no power at night or under cloud without batteries.'
         : 'Without batteries a hybrid system behaves like grid-tied and gives no backup.');
     } else if (!bank.compatible) {
-      add('critical', 'Battery does not match the inverter', bank.reason);
+      add('critical', 'Battery does not match the inverter', bank.reason, true);
     } else {
-      if (bank.used === 0) add('critical', 'Not enough batteries for one string', `The inverter needs ${bank.series} of these in series; you have ${batteryCount}.`);
+      if (bank.used === 0) add('critical', 'Not enough batteries for one string', `The inverter needs ${bank.series} of these in series; you have ${batteryCount}.`, true);
       else if (bank.leftover) add('warning', 'Leftover batteries', `Batteries wire in sets of ${bank.series} in series. ${bank.leftover} of your ${batteryCount} cannot be used.`);
       if (bank.used && sim.dischargeLimit * sim.eff < Math.min(sim.peakLoadKw, sim.invKw) - 0.01) {
         add('warning', 'Battery cannot supply peak demand alone', `At night or in a brownout the bank delivers about ${kw(sim.dischargeLimit * sim.eff)}; your appliances can draw ${kw(sim.peakLoadKw)}. Add batteries in parallel or reduce simultaneous use.`);

@@ -9,12 +9,14 @@ import { CustomForm, Picker, specLine } from './components/Modals.jsx';
 import { GoodToKnow, PriceGuide, benchmark } from './components/Guides.jsx';
 import WiringDiagram from './components/WiringDiagram.jsx';
 import { designWiring } from './lib/wiring.js';
+import { SetupCard, TipsCard } from './components/Setup.jsx';
+import { buildTips, setupSteps } from './lib/guide.js';
 
 const START = {
   systemType: 'hybrid', locationId: null, month: 'avg',
-  panelId: null, panelCount: 10, perString: 5, autoString: true,
+  panelId: null, panelCount: 1, perString: 1, autoString: true,
   inverterId: null, inverterCount: 1,
-  batteryId: null, batteryCount: 2,
+  batteryId: null, batteryCount: 1,
   topology: 'aio', controllerId: null, controllerCount: 1,
   loads: null, settings: {}, runs: { pv: 20, batt: 2, ac: 15 },
   custom: { panels: [], inverters: [], batteries: [], appliances: [], controllers: [] },
@@ -29,16 +31,6 @@ const LOAD_PRESETS = {
   'Family home': [[LED, 8, 6, 18], [FAN, 3, 10, 20], [REF, 1, 24, 0], [TV, 1, 5, 18], [[/router/i], 1, 24, 0], [[/air ?con split 1(\.0)? ?hp inverter/i, /air ?con.*1(\.0)? ?hp.*inverter/i, /air ?con/i], 1, 8, 21], [[/rice cooker, mid/i, /rice cooker/i], 1, 1, 11], [[/washing machine, top/i, /washing/i], 1, 1, 9], [[/laptop/i], 2, 8, 9]],
   'Sari-sari store': [[[/chest/i, /freezer/i], 1, 24, 0], [REF, 1, 24, 0], [LED, 4, 12, 6], [FAN, 2, 12, 8], [TV, 1, 10, 8]],
 };
-
-// Starting components: well-sourced researched items when available, typical ones otherwise.
-function defaultIds(c) {
-  const real = (l) => l.filter((x) => !x.generic && !x.custom && x.price != null && x.priceConfidence !== 'low');
-  const panel = real(c.panels).find((p) => p.watts >= 500 && p.watts <= 620) || byId(c.panels, 'panel:generic-550');
-  const inverter = real(c.inverters).find((i) => i.type === 'hybrid' && i.acW >= 5000 && i.acW <= 6000) || byId(c.inverters, 'inverter:generic-hy-5');
-  const battery = real(c.batteries).find((b) => b.type === 'lifepo4' && b.voltage > 40 && b.voltage < 60 && b.kwh >= 5 && b.kwh < 6 && b.maxDischargeA) || byId(c.batteries, 'battery:generic-lfp-48-100');
-  return { panelId: panel?.id, inverterId: inverter?.id, batteryId: battery?.id };
-}
-const DEFAULT_IDS = defaultIds(buildCatalog());
 
 let uid = 0;
 const newId = () => `l${Date.now().toString(36)}${uid++}`;
@@ -72,7 +64,7 @@ function Metric({ label: name, value, digits = 1, unit, prefix = '', sub, tone }
   );
 }
 
-function CompCard({ kind, title, item, count, onCount, onChoose, children }) {
+function CompCard({ kind, title, item, count, onCount, onChoose, missing, children }) {
   return (
     <div className={`comp${item ? '' : ' empty'}`}>
       <div className="comp-head">
@@ -89,7 +81,12 @@ function CompCard({ kind, title, item, count, onCount, onChoose, children }) {
           </div>
           {children}
         </>
-      ) : <button className="btn ghost" onClick={onChoose}>Choose {title.toLowerCase()}</button>}
+      ) : (
+        <>
+          <button className="btn ghost" onClick={onChoose}>Choose {title.toLowerCase()}</button>
+          {missing && <p className="hint">{missing}</p>}
+        </>
+      )}
     </div>
   );
 }
@@ -108,12 +105,12 @@ export default function App() {
 
   const catalog = useMemo(() => buildCatalog(cfg.custom), [cfg.custom]);
   const settings = useMemo(() => ({ ...DEFAULT_SETTINGS, ...catalog.constants, ...cfg.settings }), [catalog.constants, cfg.settings]);
-  const loads = useMemo(() => (cfg.loads ?? presetLoads('Family home', catalog.appliances)).filter((l) => byId(catalog.appliances, l.applianceId)), [cfg.loads, catalog.appliances]);
+  const loads = useMemo(() => (cfg.loads ?? []).filter((l) => byId(catalog.appliances, l.applianceId)), [cfg.loads, catalog.appliances]);
   const setLoads = (fn) => up({ loads: typeof fn === 'function' ? fn(loads) : fn });
 
-  const panel = byId(catalog.panels, cfg.panelId ?? DEFAULT_IDS.panelId);
-  const inverter = byId(catalog.inverters, cfg.inverterId ?? DEFAULT_IDS.inverterId);
-  const battery = byId(catalog.batteries, cfg.batteryId ?? DEFAULT_IDS.batteryId);
+  const panel = byId(catalog.panels, cfg.panelId);
+  const inverter = byId(catalog.inverters, cfg.inverterId);
+  const battery = byId(catalog.batteries, cfg.batteryId);
   const bench = benchmark(catalog.benchmarks, cfg.systemType, panel ? (panel.watts * cfg.panelCount) / 1000 : 0);
   const location = byId(catalog.locations, cfg.locationId) || catalog.locations[0];
   const controllerMode = cfg.systemType === 'off_grid' && cfg.topology === 'controller';
@@ -164,8 +161,9 @@ export default function App() {
 
   const setSystemType = (t) => {
     const patch = { systemType: t };
-    if (!inverter || !INVERTER_TYPES_FOR[t].includes(inverter.type)) {
-      const next = catalog.inverters.find((i) => i.type === INVERTER_TYPES_FOR[t][0] && i.acW >= (inverter?.acW ?? 0)) || catalog.inverters.find((i) => i.type === INVERTER_TYPES_FOR[t][0]);
+    // Swap an inverter that no longer fits; never pick one the user has not chosen.
+    if (inverter && !INVERTER_TYPES_FOR[t].includes(inverter.type)) {
+      const next = catalog.inverters.find((i) => i.type === INVERTER_TYPES_FOR[t][0] && i.acW >= inverter.acW) || catalog.inverters.find((i) => i.type === INVERTER_TYPES_FOR[t][0]);
       patch.inverterId = next?.id ?? null;
     }
     if (t === 'off_grid') setOutage(false);
@@ -175,18 +173,9 @@ export default function App() {
     const patch = { topology };
     const v = inverter?.battV ?? 48;
     if (topology === 'controller') {
-      if (!inverter || inverter.type !== 'battery_inverter') {
+      if (inverter && inverter.type !== 'battery_inverter') {
         const list = catalog.inverters.filter((i) => i.type === 'battery_inverter');
-        patch.inverterId = (list.find((i) => i.battV === v && i.acW >= (inverter?.acW ?? 0) * 0.8) || list.find((i) => i.battV === v) || list[0])?.id ?? null;
-      }
-      if (!byId(catalog.controllers, cfg.controllerId)) {
-        const bv = byId(catalog.inverters, patch.inverterId)?.battV ?? v;
-        const fits = catalog.controllers.filter((c) => c.type === 'mppt' && c.battVs.includes(bv));
-        const needA = panel ? (panel.watts * cfg.panelCount * 0.8) / (bv * 1.07) : 40;
-        const sorted = [...fits].sort((a, b) => a.maxChargeA - b.maxChargeA || (a.price ?? 1e9) - (b.price ?? 1e9));
-        const pick = sorted.find((c) => c.price != null && c.maxChargeA >= needA) || sorted.find((c) => c.maxChargeA >= needA) || sorted[sorted.length - 1];
-        patch.controllerId = pick?.id ?? null;
-        patch.controllerCount = pick ? Math.max(1, Math.ceil(needA / pick.maxChargeA)) : 1;
+        patch.inverterId = (list.find((i) => i.battV === v && i.acW >= inverter.acW * 0.8) || list.find((i) => i.battV === v) || list[0])?.id ?? null;
       }
     } else if (inverter?.type === 'battery_inverter') {
       const list = catalog.inverters.filter((i) => i.type === 'off_grid');
@@ -216,6 +205,15 @@ export default function App() {
   const deleteCustom = (kind, c) => setCfg((prev) => ({ ...prev, custom: { ...prev.custom, [kind]: prev.custom[kind].filter((x) => x.id !== c.id) } }));
   const patchLoad = (id, patch) => setLoads((ls) => ls.map((l) => (l.id === id ? { ...l, ...patch } : l)));
 
+  const steps = setupSteps({ systemType: cfg.systemType, controllerMode, panel, panelCount: cfg.panelCount, inverter, inverterCount: cfg.inverterCount, controller, controllerCount: cfg.controllerCount, battery, batteryCount: cfg.batteryCount, loads });
+  const ready = steps.every((s) => s.done || !s.required);
+  const blockers = ready ? checks.filter((c) => c.blocking) : [];
+  const running = ready && !blockers.length;
+  const stepFor = Object.fromEntries(steps.map((s) => [s.key, s]));
+  const tips = buildTips({ systemType: cfg.systemType, controllerMode, panel, panelCount: cfg.panelCount, inverter, controller, battery, batteryCount: cfg.batteryCount, loads, profile, sim, psh: pshFor(cfg.month), ready: running, rateSet: cfg.settings?.rate != null, hasTariffs: catalog.tariffs.length > 0, outage });
+  const sceneLoads = loads.map((l) => { const a = byId(catalog.appliances, l.applianceId); return { id: l.id, name: a.name, category: a.category, qty: l.qty }; });
+  const diagramCfg = { ...cfg, panelCount: panel ? cfg.panelCount : 0, batteryCount: battery ? cfg.batteryCount : 0 };
+
   const priced = (list) => list.filter((x) => !x.generic && !x.custom).length;
 
   return (
@@ -223,7 +221,7 @@ export default function App() {
       <header className="top">
         <div>
           <h1><span className="logo" aria-hidden="true" />Solar System Simulator <small>Philippines</small></h1>
-          <p>Pick components, add your appliances, and watch a typical day play out.</p>
+          <p>Add your devices and appliances, then watch a typical day play out.</p>
         </div>
         <div className="top-meta">
           {catalog.retrieved
@@ -270,7 +268,7 @@ export default function App() {
 
           <div className="card">
             <h2>2. Components</h2>
-            <CompCard kind="panels" title="Solar panels" item={panel} count={cfg.panelCount} onCount={(n) => up({ panelCount: n })} onChoose={() => setModal({ mode: 'pick', kind: 'panels' })}>
+            <CompCard kind="panels" missing={stepFor.panels?.message} title="Solar panels" item={panel} count={cfg.panelCount} onCount={(n) => up({ panelCount: n })} onChoose={() => setModal({ mode: 'pick', kind: 'panels' })}>
               <div className="comp-foot">
                 <span><b>{fmt(sim.arrayKw, 2)} kWp</b> array</span>
                 {(controllerMode || inverter?.type !== 'micro') && (
@@ -284,15 +282,15 @@ export default function App() {
               </div>
             </CompCard>
             {controllerMode && (
-              <CompCard kind="controllers" title="Charge controller" item={controller} count={cfg.controllerCount} onCount={(n) => up({ controllerCount: n })} onChoose={() => setModal({ mode: 'pick', kind: 'controllers' })}>
+              <CompCard kind="controllers" missing={stepFor.controllers?.message} title="Charge controller" item={controller} count={cfg.controllerCount} onCount={(n) => up({ controllerCount: n })} onChoose={() => setModal({ mode: 'pick', kind: 'controllers' })}>
                 {controller && sim.bankOk && <div className="comp-foot"><span>Passes up to <b>{fmt(sim.ctrlKw, 2)} kW</b> into the {fmt(sim.bank.voltage, 1)} V battery{sim.pwmFactor < 1 ? ` · PWM uses ${Math.round(sim.pwmFactor * 100)}% of panel output` : ''}</span></div>}
               </CompCard>
             )}
-            <CompCard kind="inverters" title="Inverter" item={inverter} count={cfg.inverterCount} onCount={(n) => up({ inverterCount: n })} onChoose={() => setModal({ mode: 'pick', kind: 'inverters' })}>
+            <CompCard kind="inverters" missing={stepFor.inverters?.message} title="Inverter" item={inverter} count={cfg.inverterCount} onCount={(n) => up({ inverterCount: n })} onChoose={() => setModal({ mode: 'pick', kind: 'inverters' })}>
               <div className="comp-foot"><span><b>{fmt(sim.invKw, 1)} kW</b> continuous · {fmt(sim.surgeKw, 1)} kW surge</span></div>
             </CompCard>
             {hasBatt && (
-              <CompCard kind="batteries" title="Battery" item={battery} count={cfg.batteryCount} onCount={(n) => up({ batteryCount: n })} onChoose={() => setModal({ mode: 'pick', kind: 'batteries' })}>
+              <CompCard kind="batteries" missing={stepFor.batteries?.message} title="Battery" item={battery} count={cfg.batteryCount} onCount={(n) => up({ batteryCount: n })} onChoose={() => setModal({ mode: 'pick', kind: 'batteries' })}>
                 {sim.bank && sim.bank.compatible && sim.bank.used > 0 && (
                   <div className="comp-foot"><span><b>{fmt(sim.bank.kwh, 1)} kWh</b> bank · {fmt(sim.bank.usableKwh, 1)} usable · {sim.bank.series > 1 ? `${sim.bank.series} in series × ${sim.bank.strings}` : `${sim.bank.strings} in parallel`} · {fmt(sim.bank.voltage, 1)} V</span></div>
                 )}
@@ -312,7 +310,7 @@ export default function App() {
             <ul className="loads">
               {loads.map((l) => {
                 const a = byId(catalog.appliances, l.applianceId);
-                const v = applianceVerdict(a, sim, cfg.systemType);
+                const v = blockers.length ? { level: 'critical', text: 'Not calculated' } : applianceVerdict(a, sim, cfg.systemType);
                 return (
                   <li key={l.id}>
                     <div className="load-top">
@@ -335,7 +333,7 @@ export default function App() {
                   </li>
                 );
               })}
-              {!loads.length && <li className="empty">No appliances yet. Add some or start from a preset.</li>}
+              {!loads.length && <li className="empty">No appliances yet. Tap + Add, or start from a preset above.</li>}
             </ul>
           </div>
 
@@ -362,8 +360,26 @@ export default function App() {
         </section>
 
         <section className="view">
+          <SetupCard steps={steps} ready={ready} presets={Object.keys(LOAD_PRESETS)}
+            onAction={(kind) => setModal({ mode: 'pick', kind })}
+            onPreset={(p) => setLoads(presetLoads(p, catalog.appliances))} />
+          {blockers.length > 0 && (
+            <div className="card blocked">
+              <h2>These parts cannot work together</h2>
+              <p className="hint">Nothing is calculated or animated until this is fixed, because the numbers would not describe a system that can run.</p>
+              <ul className="checks">
+                {blockers.map((c) => (
+                  <li key={c.id + c.title} className="critical">
+                    <span className="check-icon" aria-hidden="true">{ICON.critical}</span>
+                    <div><strong>{c.title}</strong><p>{c.detail}</p></div>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
           <div className="card stage">
-            <SystemDiagram row={row} sim={sim} cfg={cfg} controllerMode={controllerMode} controllerLabel={label(controller)} outage={outage && hasGrid} panelLabel={label(panel)} inverterLabel={label(inverter)} batteryLabel={label(battery)} />
+            <SystemDiagram row={running ? row : sim.day[9]} sim={sim} cfg={diagramCfg} live={running} loads={sceneLoads} have={{ inverter: !!inverter, battery: !!battery, controller: !!controller }} onPick={(kind) => setModal({ mode: 'pick', kind })} controllerMode={controllerMode} controllerLabel={label(controller)} outage={outage && hasGrid} panelLabel={label(panel)} inverterLabel={label(inverter)} batteryLabel={label(battery)} />
+            {running && (<>
             <div className="scrub">
               <button className="btn round" onClick={() => setPlaying((p) => !p)} aria-label={playing ? 'Pause' : 'Play the day'}>{playing ? '❚❚' : '▶'}</button>
               <input type="range" min="0" max="23" value={hour} aria-label="Time of day" onChange={(e) => { setPlaying(false); setHour(Number(e.target.value)); }} />
@@ -374,7 +390,11 @@ export default function App() {
               <span className="running-label">Running now</span>
               {row.active.length ? row.active.map((a) => <span key={a.id} className="run-chip">{a.qty > 1 ? `${a.qty}× ` : ''}{a.name}</span>) : <span className="muted">Nothing scheduled this hour</span>}
             </div>
+            </>)}
+            <p className="hint stage-hint">The house fills in as you add things. Click the roof, a room or the equipment to add or change it.</p>
           </div>
+          {!running && <TipsCard tips={tips} />}
+          {running && (<>
 
           <div className="metrics">
             <Metric label="Solar produced" value={sim.totals.potential} unit=" kWh/day" sub={`${fmt(sim.arrayKw, 2)} kWp array`} />
@@ -398,6 +418,8 @@ export default function App() {
               ))}
             </ul>
           </div>
+
+          <TipsCard tips={tips} />
 
           <div className="card">
             <h2>Where your power comes from, hour by hour</h2>
@@ -441,6 +463,7 @@ export default function App() {
               Offsets about {fmt((sim.totals.pvToLoad + sim.totals.discharge + sim.totals.gridExport) * 365 * settings.co2PerKwh / 1000, 1)} tonnes of CO₂ a year.
             </p>
           </div>
+          </>)}
           <PriceGuide bos={catalog.bos} costs={catalog.costs} />
           <GoodToKnow notes={catalog.notes} netMetering={catalog.netMetering} />
           <p className="foot">Estimates for planning only. Output uses a typical-day sun curve and average losses; real days vary with cloud, shade and roof direction. Have a licensed installer confirm string sizing, wiring and protection before buying.</p>
